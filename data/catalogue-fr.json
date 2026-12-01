@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-30T12:56:53.313454+00:00",
+  "lastUpdate": "2026-12-01T20:25:36.781272+00:00",
   "total": 4947,
   "sources": [
     "MangaDex",
@@ -27235,7 +27235,7 @@
       "mangadexId": "0b171f64-89a5-4c37-b5f9-75cca57e8787",
       "titre": "Hazure Waku no [Joutai Ijou Skill] de Saikyou ni Natta Ore ga Subete o Juurin Suru made",
       "url": "https://mangadex.org/title/0b171f64-89a5-4c37-b5f9-75cca57e8787",
-      "cover": "https://uploads.mangadex.org/covers/0b171f64-89a5-4c37-b5f9-75cca57e8787/7b3c6531-8a30-4db7-a9f7-dca0ef7c2544.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/0b171f64-89a5-4c37-b5f9-75cca57e8787/d033d751-2d45-44f8-a4de-26fe9b3b1049.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "Mimori Touka has always been something of a background character in his high school. So when he and his classmates are summoned to a fantasy land and gifted with incredible skills, it seems like the perfect opportunity to make a name for himself. The only problem? Mimori's skills are abysmal at best, and he's banished to a deadly dungeon. But as he begins to test these new abilities, he discovers just how powerful he's become. Can Mimori fight his way back to exact revenge!? ___ **Compositor:** [Uchiuchi Keyaki](https://mangadex.org/author/3b71274c-d84b-4505-bed0-1ee2adda188f) **Character Desi",
@@ -49830,6 +49830,28 @@
       "lecteurIntegre": false
     },
     {
+      "id": "mdx-e93849b2-939f-40f3-91b4-79b96133052e",
+      "mangadexId": "e93849b2-939f-40f3-91b4-79b96133052e",
+      "titre": "Medusa Dorei wo Katta",
+      "url": "https://mangadex.org/title/e93849b2-939f-40f3-91b4-79b96133052e",
+      "cover": "https://uploads.mangadex.org/covers/e93849b2-939f-40f3-91b4-79b96133052e/33fb8f04-fe91-4e0e-8ac5-841f2deb0c5d.jpg.512.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "Je ne sais pas trop pourquoi j'ai décidé d'acheter une méduse au marché aux esclaves, mais depuis, elle insiste beaucoup pour que je lui retire son bandeau des yeux. Tente-t-elle de me pétrifier ? Ou bien souhaite-t-elle réellement me voir de ses propres yeux ?",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "auteur": "Kuga Tsuniya",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "MangaDex",
+      "sourceUrl": "https://mangadex.org",
+      "lecteurIntegre": true
+    },
+    {
       "id": "ss-mega",
       "titre": "Mega",
       "url": "https://sushiscan.net/catalogue/mega/",
@@ -65556,28 +65578,6 @@
       "lecteurIntegre": false
     },
     {
-      "id": "mdx-5b93fa0f-0640-49b8-974e-954b9959929b",
-      "mangadexId": "5b93fa0f-0640-49b8-974e-954b9959929b",
-      "titre": "Shoujo Shuumatsu Ryoukou",
-      "url": "https://mangadex.org/title/5b93fa0f-0640-49b8-974e-954b9959929b",
-      "cover": "https://uploads.mangadex.org/covers/5b93fa0f-0640-49b8-974e-954b9959929b/67d556f5-91d4-4b85-b287-2f74f008e564.jpg.512.jpg",
-      "type": "manga",
-      "statut": "terminé",
-      "synopsis": "Civilization is dead, but Chito and Yuuri are still alive. So they hop aboard their Kettenkrad motorbike and aimlessly wander the ruins of the world they once knew. Day after hopeless day, they look for their next meal and fuel for their ride. But as long as they are together, even an existence as bleak as theirs has a ray or two of sunshine in it, whether they're sucking down their fill of soup or hunting for machine parts to tinker with. The experiences and feelings these two girls share in a world full of nothing give them something to live for… --- - **Won the Seiun Award for Best Comic in",
-      "genres": [
-        "Sci-Fi",
-        "Adventure",
-        "Slice of Life",
-        "Tragedy"
-      ],
-      "auteur": "Tsukumizu",
-      "note": 0.0,
-      "dernierChapitre": 0,
-      "sourceNom": "MangaDex",
-      "sourceUrl": "https://mangadex.org",
-      "lecteurIntegre": true
-    },
-    {
       "id": "mdx-f1522b1b-4b5a-4c09-bb39-8b092f4b7edd",
       "mangadexId": "f1522b1b-4b5a-4c09-bb39-8b092f4b7edd",
       "titre": "Shoukan Sareta Kenja wa Isekai wo Yuku ~Saikyou na no wa Fuyou Zaiko no Aitemu deshita~",
@@ -75762,7 +75762,7 @@
       "mangadexId": "1d25919b-e677-45c1-a64d-e40c2ea14fd5",
       "titre": "Tonari no Seki no Yatsu ga Souiu Me de Mitekuru",
       "url": "https://mangadex.org/title/1d25919b-e677-45c1-a64d-e40c2ea14fd5",
-      "cover": "https://uploads.mangadex.org/covers/1d25919b-e677-45c1-a64d-e40c2ea14fd5/22c92861-2bc1-4806-929a-cafba367ad8d.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/1d25919b-e677-45c1-a64d-e40c2ea14fd5/2a89e2c6-dafa-4a8b-8683-6ee11bf3f88b.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "Ikezawa, un des beaux gosses de son lycée, profite de sa position au sein de celui-ci pour se permettre d’être très taquin avec la gent féminine qui l’entoure. Cette réputation de pervers ne semble pas lui déranger, mais quelque chose le dérange réellement depuis peu. En effet, ce qui semblait être sa nouvelle proie, une jolie jeune fille du nom d’Eguchi, se révèle être une véritable perverse des beaux gosses, adorant taquiner ces derniers. Et notamment ce chère Ikezawa, qui n’a pas l’habitude qu’on le prenne à revers sur ses ambitions des plus perverses. Son quotidien désormais chamboulé, com",
@@ -82552,7 +82552,7 @@
       "mangadexId": "d0c60a11-0106-45cf-abfc-d131cb49868f",
       "titre": "Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau",
       "url": "https://mangadex.org/title/d0c60a11-0106-45cf-abfc-d131cb49868f",
-      "cover": "https://uploads.mangadex.org/covers/d0c60a11-0106-45cf-abfc-d131cb49868f/73f2de68-7fa2-4e0a-aed3-3f7577cbd59e.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/d0c60a11-0106-45cf-abfc-d131cb49868f/54ec225a-85b0-41f5-9493-c3d9d3cac1e9.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "Because Rein was a weak and simple beast tamer, he was expelled from the hero's group but that didn't stop his desire to be an adventurer. By taking simple quests afterwards he has a destined encounter with a strong cat girl.",
@@ -82635,7 +82635,7 @@
       "mangadexId": "eac0159f-2768-49d7-8891-4202f3e9fb8c",
       "titre": "Zenbu Kowashite Jigoku de Aishite",
       "url": "https://mangadex.org/title/eac0159f-2768-49d7-8891-4202f3e9fb8c",
-      "cover": "https://uploads.mangadex.org/covers/eac0159f-2768-49d7-8891-4202f3e9fb8c/7b751a1f-65db-47f9-a5df-6836ede2f5b9.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/eac0159f-2768-49d7-8891-4202f3e9fb8c/b3dde1f9-c005-4d79-890a-335dcd8eca95.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "Kurumi Yoshizawa, the student council president, has excellent grades and an inviting, friendly personality... on the surface at least. In reality, her days are spent struggling against her domineering mother and agonizing over her teachers' expectations. One day, Kurumi reluctantly goes to meet Naoi, her truant classmate, at her homeroom teacher's request to look after her. The situation sours quickly as Naoi sees through Kurumi's facade and makes her animosity clear. On the verge of a meltdown, Kurumi is barely able to stop herself from shoplifting, unaware that she's being recorded by Naoi…",
