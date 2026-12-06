@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-05T11:30:29.530557+00:00",
+  "lastUpdate": "2026-12-06T11:23:59.896779+00:00",
   "total": 4972,
   "sources": [
     "MangaDex",
@@ -14182,7 +14182,7 @@
       "mangadexId": "8ef11280-30bc-434b-bf61-c61e092905ac",
       "titre": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
       "url": "https://mangadex.org/title/8ef11280-30bc-434b-bf61-c61e092905ac",
-      "cover": "https://uploads.mangadex.org/covers/8ef11280-30bc-434b-bf61-c61e092905ac/b72eb9cf-203f-447b-9367-f3d296ef1c62.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/8ef11280-30bc-434b-bf61-c61e092905ac/944edf4e-089f-4705-98d5-f9766de07201.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "I, Maki Maehara, am a class loner. My first friend ever is Umi Asanagi. She is always at the center of the social circle, the girl the guys secretly whisper is the \"second cutest in the class.\" I thought a background character like me lived in a completely different world from her, but it turns out she's a huge fan of B-movies!? After becoming friends through a twist of fate, Asanagi secretly comes to hang out at my house every Friday after school. Movies, games, manga, we have a great time together sharing the exact same hobbies. \"Hey, Maehara, look! I'll let you sit right here as a special t",
@@ -29100,6 +29100,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15204-14787",
+      "titre": "I Became the Genius Bastard of a Noble Dark Clan",
+      "url": "https://www.scan-manga.com/15204-14787/I-Became-the-Genius-Bastard-of-a-Noble-Dark-Clan.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Became_the_Genius_Bastard_of_a_Noble_Dark_Clan_1_1587.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2025 - Glee et Yuin et Salbyeol",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -53845,7 +53863,7 @@
       "mangadexId": "748d2aab-cea8-4ffb-89b3-e716872cb027",
       "titre": "Negatte mo Nai Tsuihou Go kara no Slow Life? ~Intai Shita Hazu ga Nariyuki de Bishoujo Gyaru no Shishou ni Nattara Naze ka Mechakucha Natsukareta~",
       "url": "https://mangadex.org/title/748d2aab-cea8-4ffb-89b3-e716872cb027",
-      "cover": "https://uploads.mangadex.org/covers/748d2aab-cea8-4ffb-89b3-e716872cb027/0c426de6-aa3a-4957-a5b8-6ba7ca87022e.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/748d2aab-cea8-4ffb-89b3-e716872cb027/9629799b-90c0-49d5-8b5d-c40302291a06.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "Reito Harukaze, who had climbed to the highest rank of adventurers, had retired. One day, as he was thinking of living a quiet, retired life, a beautiful gal named Karen Hiiragi appeared before him. \"Hey, mister, buy me a meal!\" Upon hearing that Karen was in trouble with money, Reito decided to give her a basic lecture on dungeon conquering. \"Thanks to you, I was able to conquer my first dungeon! Master!\" He actually wanted to retire and live a slow life...",
@@ -73294,24 +73312,6 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
-      "lecteurIntegre": false
-    },
-    {
-      "id": "sm-13170-91398",
-      "titre": "The God of War Who Regressed to Level 2",
-      "url": "https://www.scan-manga.com/13170-91398/The-God-of-War-Who-Regressed-to-Level-2.html",
-      "cover": "https://static.scan-manga.com/img/manga/The_God_of_War_Who_Regressed_to_Level_2_1_3030.jpg",
-      "type": "manhwa",
-      "statut": "en cours",
-      "synopsis": "",
-      "genres": [
-        "Shonen"
-      ],
-      "auteur": "Webtoon 2023 - Yeom-Bi et Yoon-Gu Lee",
-      "note": 0.0,
-      "dernierChapitre": 0,
-      "sourceNom": "Scan-Manga",
-      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
