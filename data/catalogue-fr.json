@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-08T13:57:31.672173+00:00",
+  "lastUpdate": "2026-12-09T15:57:14.392497+00:00",
   "total": 4972,
   "sources": [
     "MangaDex",
@@ -28991,7 +28991,7 @@
       "mangadexId": "db692d58-4b13-4174-ae8c-30c515c0689c",
       "titre": "Hunter x Hunter",
       "url": "https://mangadex.org/title/db692d58-4b13-4174-ae8c-30c515c0689c",
-      "cover": "https://uploads.mangadex.org/covers/db692d58-4b13-4174-ae8c-30c515c0689c/aa112927-f1e5-4fe4-a4db-7fd4a1536e3c.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/db692d58-4b13-4174-ae8c-30c515c0689c/1d8757ea-411c-4045-96fc-79002c61af55.jpg.512.jpg",
       "type": "manga",
       "statut": "pause",
       "synopsis": "From Viz: Gon might be a country boy, but he has high aspirations. Despite his Aunt Mito's protests, Gon decides to follow in his father's footsteps and become a legendary Hunter. The Hunter hopefuls begin their journey by storm-tossed ship, where Gon meets Leorio and Kurapika, the only other applicants who aren't devastated by bouts of seasickness. Having survived the terrors of the high seas, Gon and his companions now have to prove their worth in a variety of tests in order to find the elusive Exam Hall. And once they get there, will they ever leave alive?",
@@ -29001,7 +29001,7 @@
         "Adventure",
         "Philosophical",
         "Drama",
-        "Fantasy"
+        "Horror"
       ],
       "auteur": "Togashi Yoshihiro",
       "note": 0.0,
@@ -56103,7 +56103,7 @@
       "mangadexId": "a1c7c817-4e59-43b7-9365-09675a149a6f",
       "titre": "One Piece",
       "url": "https://mangadex.org/title/a1c7c817-4e59-43b7-9365-09675a149a6f",
-      "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/2f4aca53-64c7-46ac-ae85-3bc9b3169890.png.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/5d86f87d-c96b-492b-a184-1aa775b3a1a3.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "From Viz: As a child, Monkey D. Luffy was inspired to become a pirate by listening to the tales of \"Red-Haired\" Shanks. But his life changed when Luffy accidentally ate the Gum-Gum Devil Fruit and gained the power to stretch like rubber at the cost of never being able to swim again. Years later, still vowing to become the king of the pirates, Luffy sets out on his adventure one guy alone in a rowboat, in search of the legendary \"One Piece,\" said to be the greatest treasure in the world. The best-selling manga in history and tied with Superman for the best-selling comics in history. --- **Note:",
@@ -62260,7 +62260,7 @@
       "mangadexId": "e4f385f0-d6c3-4eae-a953-f4c4b7ebd40d",
       "titre": "Saikyou Onna Shishou-tachi ga Ikusei Houshin o Megutte Shuraba",
       "url": "https://mangadex.org/title/e4f385f0-d6c3-4eae-a953-f4c4b7ebd40d",
-      "cover": "https://uploads.mangadex.org/covers/e4f385f0-d6c3-4eae-a953-f4c4b7ebd40d/573fdf24-1128-40d9-8809-8d3e582b9478.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/e4f385f0-d6c3-4eae-a953-f4c4b7ebd40d/623dd3a2-27d0-4d71-ad8d-952ddf75626a.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "There are three female masters who are known to be the strongest in the world. The only thing they can't get their hands on... their ideal man. \"If there are no ideal men, why not raise one ourselves!?\" As they skim over the list of candidates, the ladies' eyes all fixate on one boy. A level 0 with no shred of talent... ___ **Character Designer:** [Tajima Ryuushi](https://mangadex.org/author/3ac15f57-6a12-4018-b549-30aab86fc6c8)",
@@ -62784,24 +62784,6 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
-      "lecteurIntegre": false
-    },
-    {
-      "id": "sm-16728",
-      "titre": "Sand Mage of the Burnt Desert",
-      "url": "https://www.scan-manga.com/16728/Sand-Mage-of-the-Burnt-Desert.html",
-      "cover": "https://static.scan-manga.com/img/manga/Sand_Mage_of_the_Burnt_Desert_1_4029.jpg",
-      "type": "manhwa",
-      "statut": "en cours",
-      "synopsis": "",
-      "genres": [
-        "Shonen"
-      ],
-      "auteur": "",
-      "note": 0.0,
-      "dernierChapitre": 0,
-      "sourceNom": "Scan-Manga",
-      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -67067,6 +67049,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16684",
+      "titre": "Solo EX-Rank Summoner",
+      "url": "https://www.scan-manga.com/16684/Solo-EX-Rank-Summoner.html",
+      "cover": "https://static.scan-manga.com/img/manga/Solo_EX-Rank_Summoner_1_1046.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -76187,7 +76187,7 @@
       "mangadexId": "1d25919b-e677-45c1-a64d-e40c2ea14fd5",
       "titre": "Tonari no Seki no Yatsu ga Souiu Me de Mitekuru",
       "url": "https://mangadex.org/title/1d25919b-e677-45c1-a64d-e40c2ea14fd5",
-      "cover": "https://uploads.mangadex.org/covers/1d25919b-e677-45c1-a64d-e40c2ea14fd5/2a89e2c6-dafa-4a8b-8683-6ee11bf3f88b.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/1d25919b-e677-45c1-a64d-e40c2ea14fd5/61c92ccd-ec97-492f-83e2-03be7e8bbc81.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "Ikezawa, un des beaux gosses de son lycée, profite de sa position au sein de celui-ci pour se permettre d’être très taquin avec la gent féminine qui l’entoure. Cette réputation de pervers ne semble pas lui déranger, mais quelque chose le dérange réellement depuis peu. En effet, ce qui semblait être sa nouvelle proie, une jolie jeune fille du nom d’Eguchi, se révèle être une véritable perverse des beaux gosses, adorant taquiner ces derniers. Et notamment ce chère Ikezawa, qui n’a pas l’habitude qu’on le prenne à revers sur ses ambitions des plus perverses. Son quotidien désormais chamboulé, com",
