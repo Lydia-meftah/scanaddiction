@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-09T15:57:14.392497+00:00",
+  "lastUpdate": "2026-12-10T17:44:18.945400+00:00",
   "total": 4972,
   "sources": [
     "MangaDex",
@@ -25149,6 +25149,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17155",
+      "titre": "Global Awakening: The Synthesis Master Starts with an Undead Army",
+      "url": "https://www.scan-manga.com/17155/Global-Awakening-The-Synthesis-Master-Starts-with-an-Undead-Army.html",
+      "cover": "https://static.scan-manga.com/img/manga/Global_Awakening_The_Synthesis_Master_Starts_with_an_Undead_Army_1_7120.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2026 - Wu Kai et A.S.S. Wujinhai",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-gloutons-dragons",
       "titre": "Gloutons Dragons",
       "url": "https://sushiscan.net/catalogue/gloutons-dragons/",
@@ -31048,8 +31066,8 @@
       "url": "https://mangadex.org/title/6a769300-091e-49ab-8cd3-cc32c360ecc0",
       "cover": "https://uploads.mangadex.org/covers/6a769300-091e-49ab-8cd3-cc32c360ecc0/97a0ae96-add4-4329-b5aa-615fe46a397d.jpg.512.jpg",
       "type": "manga",
-      "statut": "en cours",
-      "synopsis": "A man suddenly found himself standing alone on a mountain filled with plants and creatures he'd never seen before. Transported to another world with nothing but the clothes on his back, he wasn’t granted any convenient otherworldly bonuses. His wish isn't to become a hero or to build a harem, but simply to “live safely”. This is the story of a man who survives in another world using only his Comprehension as his weapon! ___ **Character Designer:** [Hitaki Yuu](https://mangadex.org/author/a05343f6-4b94-4f34-bc99-f6321e00745c)",
+      "statut": "pause",
+      "synopsis": "A man suddenly found himself standing alone on a mountain filled with plants and creatures he'd never seen before. Transported to another world with nothing but the clothes on his back, he wasn’t granted any convenient otherworldly bonuses. His wish isn't to become a hero or to build a harem, but simply to “live safely”. This is the story of a man who survives in another world using only his Comprehension as his weapon! ***Series went on temporary Hiatus in December 2026 to prepare for the next Story Arc*** ___ **Character Designer:** [Hitaki Yuu](https://mangadex.org/author/a05343f6-4b94-4f34",
       "genres": [
         "Thriller",
         "Action",
@@ -42744,9 +42762,9 @@
       "lecteurIntegre": false
     },
     {
-      "id": "sm-14951-08358",
+      "id": "sm-14951-07133",
       "titre": "Legendary Hero Is an Academy Honors Student",
-      "url": "https://www.scan-manga.com/14951-08358/Legendary-Hero-Is-an-Academy-Honors-Student.html",
+      "url": "https://www.scan-manga.com/14951-07133/Legendary-Hero-Is-an-Academy-Honors-Student.html",
       "cover": "https://static.scan-manga.com/img/manga/Legendary_Hero_Is_an_Academy_Honors_Student_1_376.jpg",
       "type": "manhwa",
       "statut": "en cours",
@@ -50202,29 +50220,6 @@
       "lecteurIntegre": false
     },
     {
-      "id": "mdx-87acdf66-30a9-4800-8a03-754c64e382b1",
-      "mangadexId": "87acdf66-30a9-4800-8a03-754c64e382b1",
-      "titre": "MEMORIZE",
-      "url": "https://mangadex.org/title/87acdf66-30a9-4800-8a03-754c64e382b1",
-      "cover": "https://uploads.mangadex.org/covers/87acdf66-30a9-4800-8a03-754c64e382b1/16d5173f-e7fe-4089-a8e2-4d4b0168c90e.jpg.512.jpg",
-      "type": "manhwa",
-      "statut": "annulé",
-      "synopsis": "\"Do you truly wish to repeat those ten years of torment?\" Having summoned to the alternate, game-like universe of the Hall Plain 10 years ago by mysterious angelic beings, Soohyun has finally reached the apex of the world. But at what cost? Using his privilege as the apex, Soohyun invokes the power of Code Zero to go back 10 years and rectify his past filled with tragedy. --- - [Webtoon Trailer](https://www.youtube.com/watch?v=V_TJtjhNaF8) --- - [Official Vietnamese Translation](https://www.comico.vn/title/149) - [Official Japanese Translation](https://www.comico.jp/articleList.nhn?titleNo=313",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Isekai",
-        "Fantasy",
-        "Tragedy"
-      ],
-      "auteur": "Ro Yu Jin (로유진)",
-      "note": 0.0,
-      "dernierChapitre": 0,
-      "sourceNom": "MangaDex",
-      "sourceUrl": "https://mangadex.org",
-      "lecteurIntegre": true
-    },
-    {
       "id": "ss-menage-a-trois",
       "titre": "Menage A Trois",
       "url": "https://sushiscan.net/catalogue/menage-a-trois/",
@@ -50787,6 +50782,28 @@
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
       "lecteurIntegre": false
+    },
+    {
+      "id": "mdx-3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c",
+      "mangadexId": "3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c",
+      "titre": "Mimi",
+      "url": "https://mangadex.org/title/3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c",
+      "cover": "https://uploads.mangadex.org/covers/3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c/81904858-24a3-456c-bd03-29eba093645b.png.512.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "Elle s'appelle Mimi, c'est une personne tout à fait normale et équilibrée. Voici son histoire.",
+      "genres": [
+        "Psychological",
+        "Romance",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "auteur": "Nhim",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "MangaDex",
+      "sourceUrl": "https://mangadex.org",
+      "lecteurIntegre": true
     },
     {
       "id": "ss-mimizuku-et-le-roi-de-la-nuit",
@@ -74613,22 +74630,6 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
-      "lecteurIntegre": false
-    },
-    {
-      "id": "sm-16175-72601",
-      "titre": "The Wandering Knight",
-      "url": "https://www.scan-manga.com/16175-72601/The-Wandering-Knight-s-Survival-Manual.html",
-      "cover": "https://static.scan-manga.com/img/manga/The_Wandering_Knight-s_Survival_Manual_1_1503.jpg",
-      "type": "manga",
-      "statut": "en cours",
-      "synopsis": "",
-      "genres": [],
-      "auteur": "",
-      "note": 0.0,
-      "dernierChapitre": 0,
-      "sourceNom": "Scan-Manga",
-      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
