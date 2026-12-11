@@ -416,6 +416,7 @@ async function initSA(slug, chapNum) {
     const r = await fetch(`${SA}/${encodeURIComponent(slug)}/series.json`);
     if (!r.ok) throw new Error(r.status === 404 ? "série inconnue" : `HTTP ${r.status}`);
     const s = await r.json();
+    if (s.visible === false) { showError("Série indisponible", "Cette série n'est pas accessible pour le moment."); return; }
     const titre = s.titre || slug;
     setMangaHeader(titre, s.cover ? `${SA}/${slug}/${s.cover}` : "",
       `${s.statut ? s.statut.charAt(0).toUpperCase() + s.statut.slice(1) : "En cours"} · Traduction Scanaddiction`);
