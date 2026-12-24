@@ -1,8 +1,9 @@
 {
-  "lastUpdate": "2026-12-23T09:33:48.498399+00:00",
-  "total": 4947,
+  "lastUpdate": "2026-12-24T09:56:11.564041+00:00",
+  "total": 5144,
   "sources": [
     "MangaDex",
+    "Scan-Manga",
     "Sushiscan"
   ],
   "oeuvres": [
@@ -1650,6 +1651,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14413",
+      "titre": "A Cat, Adopted by a Wolf Family ?",
+      "url": "https://www.scan-manga.com/14413/A-Cat-Adopted-by-a-Wolf-Family.html",
+      "cover": "https://static.scan-manga.com/img/manga/I-m_a_Cat_but_I_was_Adopted_by_a_Wolf_Family_1_8009.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-a-certain-scientific-railgun",
       "titre": "A Certain Scientific Railgun",
       "url": "https://sushiscan.net/catalogue/a-certain-scientific-railgun/",
@@ -1736,6 +1755,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17423",
+      "titre": "A Divine Masquerade",
+      "url": "https://www.scan-manga.com/17423/A-Divine-Masquerade.html",
+      "cover": "https://static.scan-manga.com/img/manga/A_Divine_Masquerade_1_2367.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2024 - Jayessart",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-a-doll-a",
       "titre": "A Doll A",
       "url": "https://sushiscan.net/catalogue/a-doll-a/",
@@ -1749,6 +1786,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14952",
+      "titre": "A Dragonslayer",
+      "url": "https://www.scan-manga.com/14952/A-Dragonslayer-s-Peerless-Regression.html",
+      "cover": "https://static.scan-manga.com/img/manga/A_Dragonslayer-s_Peerless_Regression_1_4641.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -1832,6 +1885,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17577",
+      "titre": "A King Is Born on the Road",
+      "url": "https://www.scan-manga.com/17577/A-King-Is-Born-on-the-Road.html",
+      "cover": "https://static.scan-manga.com/img/manga/A_King_Is_Born_on_the_Road_1_3877.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-a-la-merci-de-son-ennemi",
       "titre": "A La Merci De Son Ennemi",
       "url": "https://sushiscan.net/catalogue/a-la-merci-de-son-ennemi/",
@@ -1893,6 +1964,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15416-28256",
+      "titre": "A Regressor",
+      "url": "https://www.scan-manga.com/15416-28256/A-Regressor-s-Tale-of-Cultivation.html",
+      "cover": "https://static.scan-manga.com/img/manga/A_Regressor-s_Tale_of_Cultivation_1_5252.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -1964,6 +2051,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-12644-91691",
+      "titre": "A Sunny Night Walk",
+      "url": "https://www.scan-manga.com/12644-91691/A-Sunny-Night-Walk.html",
+      "cover": "https://static.scan-manga.com/img/manga/A_Sunny_Night_Walk_1_368.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2022 - Nada et Shinryo",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -2047,6 +2152,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-11858-96227",
+      "titre": "A Well-Known Love Affair",
+      "url": "https://www.scan-manga.com/11858-96227/A-Well-Known-Love-Affair.html",
+      "cover": "https://static.scan-manga.com/img/manga/A_Well-Known_Love_Affair_1_2375.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2022 - Peanut",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-a-x-e-judgment-day",
       "titre": "A X E Judgment Day",
       "url": "https://sushiscan.net/catalogue/a-x-e-judgment-day/",
@@ -2108,6 +2231,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17283",
+      "titre": "About Things That Haven",
+      "url": "https://www.scan-manga.com/17283/About-Things-That-Haven-t-Occurred-Yet.html",
+      "cover": "https://static.scan-manga.com/img/manga/About_Things_That_Haven-t_Occurred_Yet_1_6699.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -2175,6 +2314,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14499-91120",
+      "titre": "Absolute Regression",
+      "url": "https://www.scan-manga.com/14499-91120/Absolute-Regression.html",
+      "cover": "https://static.scan-manga.com/img/manga/Absolute_Regression_1_2175.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-absolute-superman",
       "titre": "Absolute Superman",
       "url": "https://sushiscan.net/catalogue/absolute-superman/",
@@ -2236,6 +2393,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-13163-76687",
+      "titre": "Academy’s Genius Swordmaster",
+      "url": "https://www.scan-manga.com/13163-76687/Academy%E2%80%99s-Genius-Swordmaster.html",
+      "cover": "https://static.scan-manga.com/img/manga/Academy’s_Genius_Swordmaster_1_2769.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2023 - Seok Wando et Sichi",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -2552,6 +2727,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15509-21442",
+      "titre": "After the School Belle Dumped Me, I Became a Martial Arts God",
+      "url": "https://www.scan-manga.com/15509-21442/After-the-School-Belle-Dumped-Me-I-Became-a-Martial-Arts-God.html",
+      "cover": "https://static.scan-manga.com/img/manga/After_the_School_Belle_Dumped_Me_I_Became_a_Martial_Arts_God_1_8914.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2025 - Wenyuan Culture",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -4409,6 +4602,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17583",
+      "titre": "Anoko no Reizouko",
+      "url": "https://www.scan-manga.com/17583/Anoko-no-Reizouko.html",
+      "cover": "https://static.scan-manga.com/img/manga/Anoko_no_Reizouko_1_420.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Haru Fujiwara",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -6477,6 +6688,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17379",
+      "titre": "Baby Lynx of the Tiger Family",
+      "url": "https://www.scan-manga.com/17379/Baby-Lynx-of-the-Tiger-Family.html",
+      "cover": "https://static.scan-manga.com/img/manga/Baby_Lynx_of_the_Tiger_Family_1_2285.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2026 - Nokta et Chanok et Sipsam",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -9102,6 +9331,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16825",
+      "titre": "Became the Rebel of the Necromancer Family",
+      "url": "https://www.scan-manga.com/16825/Became-the-Rebel-of-the-Necromancer-Family.html",
+      "cover": "https://static.scan-manga.com/img/manga/Became_the_Rebel_of_the_Necromancer_Family_1_6620.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-beck",
       "titre": "Beck",
       "url": "https://sushiscan.net/catalogue/beck/",
@@ -11164,6 +11411,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-5686-33005",
+      "titre": "Blue Lock",
+      "url": "https://www.scan-manga.com/5686-33005/Blue-Lock.html",
+      "cover": "https://static.scan-manga.com/img/manga/Blue_Lock_1_9167.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Muneyuki Kaneshiro et Yuusuke Nomura",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-blue-lock-egoist-bible-guide-officiel",
       "titre": "Blue Lock Egoist Bible Guide Officiel",
       "url": "https://sushiscan.net/catalogue/blue-lock-egoist-bible-guide-officiel/",
@@ -11673,6 +11938,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17512",
+      "titre": "Boukansha no Koi",
+      "url": "https://www.scan-manga.com/17512/Boukansha-no-Koi.html",
+      "cover": "https://static.scan-manga.com/img/manga/Boukansha_no_Koi_1_1048.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2023 - Natsu et Ryo Yoshida",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -13108,6 +13391,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17575",
+      "titre": "CEO",
+      "url": "https://www.scan-manga.com/17575/CEO.html",
+      "cover": "https://static.scan-manga.com/img/manga/CEO_1_5233.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2026 - Gwang Jin et Ji-Min Kim",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-ces-jours-qui-disparaissent",
       "titre": "Ces Jours Qui Disparaissent",
       "url": "https://sushiscan.net/catalogue/ces-jours-qui-disparaissent/",
@@ -13286,6 +13587,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17346",
+      "titre": "Change Your Story",
+      "url": "https://www.scan-manga.com/17346/Change-Your-Story.html",
+      "cover": "https://static.scan-manga.com/img/manga/Change_Your_Story_1_9210.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2025 - Renya",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -13793,6 +14112,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17040",
+      "titre": "Chronicles of the Demon-Slaying Cultivator",
+      "url": "https://www.scan-manga.com/17040/Chronicles-of-the-Demon-Slaying-Cultivator.html",
+      "cover": "https://static.scan-manga.com/img/manga/Chronicles_of_the_Demon-Slaying_Cultivator_1_7868.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-chroniques-de-la-lune-noire",
       "titre": "Chroniques De La Lune Noire",
       "url": "https://sushiscan.net/catalogue/chroniques-de-la-lune-noire/",
@@ -14165,7 +14502,7 @@
       "mangadexId": "8ef11280-30bc-434b-bf61-c61e092905ac",
       "titre": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
       "url": "https://mangadex.org/title/8ef11280-30bc-434b-bf61-c61e092905ac",
-      "cover": "https://uploads.mangadex.org/covers/8ef11280-30bc-434b-bf61-c61e092905ac/944edf4e-089f-4705-98d5-f9766de07201.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/8ef11280-30bc-434b-bf61-c61e092905ac/c3f02b50-73ca-41f0-adb0-d597c444ad58.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "I, Maki Maehara, am a class loner. My first friend ever is Umi Asanagi. She is always at the center of the social circle, the girl the guys secretly whisper is the \"second cutest in the class.\" I thought a background character like me lived in a completely different world from her, but it turns out she's a huge fan of B-movies!? After becoming friends through a twist of fate, Asanagi secretly comes to hang out at my house every Friday after school. Movies, games, manga, we have a great time together sharing the exact same hobbies. \"Hey, Maehara, look! I'll let you sit right here as a special t",
@@ -14525,6 +14862,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16296-86845",
+      "titre": "Colorist",
+      "url": "https://www.scan-manga.com/16296-86845/Colorist.html",
+      "cover": "https://static.scan-manga.com/img/manga/Colorist_1_1933.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2025 - 89line",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-colorless",
       "titre": "Colorless",
       "url": "https://sushiscan.net/catalogue/colorless/",
@@ -14829,6 +15184,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16925",
+      "titre": "Conquering The World With A Single Punch",
+      "url": "https://www.scan-manga.com/16925/Conquering-The-World-With-A-Single-Punch.html",
+      "cover": "https://static.scan-manga.com/img/manga/Conquering_The_World_With_A_Single_Punch_1_70.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-conquetes",
       "titre": "Conquetes",
       "url": "https://sushiscan.net/catalogue/conquetes/",
@@ -15007,6 +15380,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17308",
+      "titre": "Copying Skills with Affinity !",
+      "url": "https://www.scan-manga.com/17308/Copying-Skills-with-Affinity.html",
+      "cover": "https://static.scan-manga.com/img/manga/Copying_Skills_with_Affinity_1_1751.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -15958,6 +16349,42 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-17354",
+      "titre": "Damn Necromancer",
+      "url": "https://www.scan-manga.com/17354/Damn-Necromancer.html",
+      "cover": "https://static.scan-manga.com/img/manga/Damn_Necromancer_1_6816.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-11086-17226",
+      "titre": "Damn Reincarnation",
+      "url": "https://www.scan-manga.com/11086-17226/Damn-Reincarnation.html",
+      "cover": "https://static.scan-manga.com/img/manga/Damn_Reincarnation_1_2350.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-damn-reincarnation",
@@ -17344,6 +17771,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17384",
+      "titre": "Dead But Not Gone",
+      "url": "https://www.scan-manga.com/17384/Dead-But-Not-Gone.html",
+      "cover": "https://static.scan-manga.com/img/manga/Dead_But_Not_Gone_1_703.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2023 - R. Schaeffer et Mioko_san",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-dead-end-loop",
       "titre": "Dead End Loop",
       "url": "https://sushiscan.net/catalogue/dead-end-loop/",
@@ -18056,6 +18501,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17574",
+      "titre": "Dekaketsu PowerHara Tenchou ni Shiboraretai!",
+      "url": "https://www.scan-manga.com/17574/Dekaketsu-PowerHara-Tenchou-ni-Shiboraretai.html",
+      "cover": "https://static.scan-manga.com/img/manga/Dekaketsu_PowerHara_Tenchou_ni_Shiboraretai_1_7230.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Toku et Neko Denki",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-demain-les-oiseaux-edition-prestige",
       "titre": "Demain Les Oiseaux Edition Prestige",
       "url": "https://sushiscan.net/catalogue/demain-les-oiseaux-edition-prestige/",
@@ -18229,6 +18692,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16541",
+      "titre": "Demonic Beast Hunter Survival Guide",
+      "url": "https://www.scan-manga.com/16541/Demonic-Beast-Hunter-Survival-Guide.html",
+      "cover": "https://static.scan-manga.com/img/manga/Demonic_Beast_Hunter_Survival_Guide_1_6488.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -19779,6 +20260,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-16999",
+      "titre": "Dragon no I de Oyasumi",
+      "url": "https://www.scan-manga.com/16999/Dragon-no-I-de-Oyasumi.html",
+      "cover": "https://static.scan-manga.com/img/manga/Dragon_no_I_de_Oyasumi_1_1269.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Ryuu Nishimura et Oohashi Yuu",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-dragon-quest-emblem-of-roto",
       "titre": "Dragon Quest Emblem Of Roto",
       "url": "https://sushiscan.net/catalogue/dragon-quest-emblem-of-roto/",
@@ -20387,6 +20886,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-15502",
+      "titre": "Eat Me Up If You Can",
+      "url": "https://www.scan-manga.com/15502/Eat-Me-Up-If-You-Can-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Eat_Me_Up_If_You_Can_(Novel)_1_8124.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "ZIG",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-eater",
       "titre": "Eater",
       "url": "https://sushiscan.net/catalogue/eater/",
@@ -20653,6 +21170,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-8484-17796",
+      "titre": "Eleceed",
+      "url": "https://www.scan-manga.com/8484-17796/Eleceed.html",
+      "cover": "https://static.scan-manga.com/img/manga/Eleceed_1_6427.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -20992,6 +21527,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-15257-21919",
+      "titre": "Emperor of Solo Play",
+      "url": "https://www.scan-manga.com/15257-21919/Emperor-of-Solo-Play.html",
+      "cover": "https://static.scan-manga.com/img/manga/Emperor_of_Solo_Play_1_5148.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-empire-usa",
       "titre": "Empire Usa",
       "url": "https://sushiscan.net/catalogue/empire-usa/",
@@ -21136,6 +21689,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17048",
+      "titre": "En travesti: I Became a Fake Prince",
+      "url": "https://www.scan-manga.com/17048/En-travesti-I-Became-a-Fake-Prince.html",
+      "cover": "https://static.scan-manga.com/img/manga/En_travesti_I_Became_a_Fake_Prince_1_3250.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-ec514ef4-fb77-43b9-b9b4-528229de1308",
       "mangadexId": "ec514ef4-fb77-43b9-b9b4-528229de1308",
       "titre": "En'en no Shouboutai",
@@ -21251,6 +21822,42 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16552",
+      "titre": "Enigmatica",
+      "url": "https://www.scan-manga.com/16552/Enigmatica.html",
+      "cover": "https://static.scan-manga.com/img/manga/Enigmatica_1_3411.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Kanji Shiba",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14814-51638",
+      "titre": "Entomologist In Sichuan Tang Clan",
+      "url": "https://www.scan-manga.com/14814-51638/Entomologist-In-Sichuan-Tang-Clan.html",
+      "cover": "https://static.scan-manga.com/img/manga/Entomologist_In_Sichuan_Tang_Clan_1_1951.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -21561,6 +22168,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14386",
+      "titre": "Even Though I Was Possessed as a Villain, I Still Want to Raise a Cat",
+      "url": "https://www.scan-manga.com/14386/Even-Though-I-Was-Possessed-as-a-Villain-I-Still-Want-to-Raise-a-Cat.html",
+      "cover": "https://static.scan-manga.com/img/manga/Even_Though_I_Was_Possessed_as_a_Villain_I_Still_Want_to_Raise_a_Cat_1_5249.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2024 - Chanyeon et Anjeonmo",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -22407,6 +23032,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-17544",
+      "titre": "Fell Into the Murim With an Insta-Kill Skill",
+      "url": "https://www.scan-manga.com/17544/Fell-Into-the-Murim-With-an-Insta-Kill-Skill.html",
+      "cover": "https://static.scan-manga.com/img/manga/Fell_Into_the_Murim_With_an_Insta-Kill_Skill_1_8841.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-ff",
@@ -23383,6 +24026,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-13586",
+      "titre": "Friends Shouldn",
+      "url": "https://www.scan-manga.com/13586/Friends-Shouldn-t-Act-This-Way.html",
+      "cover": "https://static.scan-manga.com/img/manga/Friends_Shouldn-t_Act_This_Way_1_96.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-frieren",
       "titre": "Frieren",
       "url": "https://sushiscan.net/catalogue/frieren/",
@@ -23460,6 +24119,42 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14408",
+      "titre": "From Goblin to Goblin God",
+      "url": "https://www.scan-manga.com/14408/From-Goblin-to-Goblin-God.html",
+      "cover": "https://static.scan-manga.com/img/manga/From_Goblin_to_Goblin_God_1_55.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-12321",
+      "titre": "Frozen Wolf, Fire Dragon",
+      "url": "https://www.scan-manga.com/12321/Frozen-Wolf-Fire-Dragon.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Heroine_Wants_Me_As_Her_Sister-in-Law_1_5396.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -23900,7 +24595,7 @@
       "mangadexId": "5896ba9b-7bf0-42a3-94eb-15dcb70fafba",
       "titre": "Gacha wo Mawashite Nakama wo Fuyasu - Saikyou no Bishoujo Gundan wo Tsukuriagero",
       "url": "https://mangadex.org/title/5896ba9b-7bf0-42a3-94eb-15dcb70fafba",
-      "cover": "https://uploads.mangadex.org/covers/5896ba9b-7bf0-42a3-94eb-15dcb70fafba/664511cf-4ac1-4880-8c10-97c5d7ce8087.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/5896ba9b-7bf0-42a3-94eb-15dcb70fafba/362f1984-cd24-486e-826f-81654351045c.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "For some reason, he was invited to another world after he rolled the gacha like he usually does. The gacha from the social game is available in his trusted smartphone. It was a convenient and cheat tool that can give out equipment and beautiful girl characters. He now aims to create the world's strongest army of beautiful girls in another world. ___ **Alternative Official English**: [Omoi (Formerly Azuki Manga)](https://www.omoi.com/series/gacha-girls-corps)",
@@ -24454,6 +25149,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-15735",
+      "titre": "Genius Blacksmith",
+      "url": "https://www.scan-manga.com/15735/Genius-Blacksmith-s-Game.html",
+      "cover": "https://static.scan-manga.com/img/manga/Genius_Blacksmith-s_Game_1_4948.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-1ef6ddce-7930-45ae-a335-9a45604b99f7",
       "mangadexId": "1ef6ddce-7930-45ae-a335-9a45604b99f7",
       "titre": "Genjitsushugi Yuusha no Oukoku Saikenki",
@@ -24476,6 +25187,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-3922-75641",
+      "titre": "Genjitsushugisha no Oukokukaizouki",
+      "url": "https://www.scan-manga.com/3922-75641/Genjitsushugisha-no-Oukokukaizouki-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Genjitsushugisha_no_Oukokukaizouki_(Novel)_1_1927.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Dozeumaru et Fuyuyuki",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "mdx-00b64b8f-cb7e-4322-9855-3669fe210ac7",
@@ -24980,6 +25709,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-17466",
+      "titre": "Giselle the Unbreakable",
+      "url": "https://www.scan-manga.com/17466/Giselle-the-Unbreakable.html",
+      "cover": "https://static.scan-manga.com/img/manga/Giselle_the_Unbreakable_1_8767.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-give-my-regards-to-black-jack",
       "titre": "Give My Regards To Black Jack",
       "url": "https://sushiscan.net/catalogue/give-my-regards-to-black-jack/",
@@ -25041,6 +25788,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17155",
+      "titre": "Global Awakening: The Synthesis Master Starts with an Undead Army",
+      "url": "https://www.scan-manga.com/17155/Global-Awakening-The-Synthesis-Master-Starts-with-an-Undead-Army.html",
+      "cover": "https://static.scan-manga.com/img/manga/Global_Awakening_The_Synthesis_Master_Starts_with_an_Undead_Army_1_7120.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2026 - Wu Kai et A.S.S. Wujinhai",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -25209,6 +25974,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15100",
+      "titre": "God-Level Assassin, I",
+      "url": "https://www.scan-manga.com/15100/God-Level-Assassin-I-m-the-Shadow.html",
+      "cover": "https://static.scan-manga.com/img/manga/God-Level_Assassin_I-m_the_Shadow_1_4790.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -26706,6 +27487,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17571",
+      "titre": "Hanazakari no Hikitsugi",
+      "url": "https://www.scan-manga.com/17571/Hanazakari-no-Hikitsugi.html",
+      "cover": "https://static.scan-manga.com/img/manga/Hanazakari_no_Hikitsugi_1_9534.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Webtoon 2020 - Mitsu Izumi",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-hand-of-fate",
       "titre": "Hand Of Fate",
       "url": "https://sushiscan.net/catalogue/hand-of-fate/",
@@ -27567,6 +28366,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-11430-36777",
+      "titre": "Helmut: The Forsaken Child",
+      "url": "https://www.scan-manga.com/11430-36777/Helmut-The-Forsaken-Child.html",
+      "cover": "https://static.scan-manga.com/img/manga/Helmut_The_Forsaken_Child_1_7810.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-30f33cd0-a65b-4b13-a660-bee2940bc551",
       "mangadexId": "30f33cd0-a65b-4b13-a660-bee2940bc551",
       "titre": "Henjo ~Hen na Joshi Kousei Amaguri Senko~",
@@ -27699,6 +28516,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-13647-25436",
+      "titre": "Hero X Demon Queen",
+      "url": "https://www.scan-manga.com/13647-25436/Hero-X-Demon-Queen.html",
+      "cover": "https://static.scan-manga.com/img/manga/Hero_X_Demon_Queen_1_2948.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2023 - &#25342;&#37096;",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-heroes-in-crisis",
       "titre": "Heroes In Crisis",
       "url": "https://sushiscan.net/catalogue/heroes-in-crisis/",
@@ -27827,6 +28662,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14630-90853",
+      "titre": "Hiding a Logistics Center in the Apocalypse",
+      "url": "https://www.scan-manga.com/14630-90853/Hiding-a-Logistics-Center-in-the-Apocalypse.html",
+      "cover": "https://static.scan-manga.com/img/manga/Hiding_a_Logistics_Center_in_the_Apocalypse_1_6822.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-higanjima-lile-des-vampires",
       "titre": "Higanjima Lile Des Vampires",
       "url": "https://sushiscan.net/catalogue/higanjima-lile-des-vampires/",
@@ -27893,6 +28746,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16450",
+      "titre": "High-Martial World: One Hand to Overwhelm Three Thousand Emperors!",
+      "url": "https://www.scan-manga.com/16450/High-Martial-World-One-Hand-to-Overwhelm-Three-Thousand-Emperors.html",
+      "cover": "https://static.scan-manga.com/img/manga/High-Martial_World_One_Hand_to_Overwhelm_Three_Thousand_Emperors_1_6419.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2025 - &#28459;&#21019;&#22530;",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -28720,6 +29591,42 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17579",
+      "titre": "How To Heal A Sick Childhood Friend",
+      "url": "https://www.scan-manga.com/17579/How-To-Heal-A-Sick-Childhood-Friend.html",
+      "cover": "https://static.scan-manga.com/img/manga/How_To_Heal_A_Sick_Childhood_Friend_1_9741.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2026 - So-Yoon Lee et V_An",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17017",
+      "titre": "Howling Blaze: The Funeral Flame Blade And The Immortal Witch",
+      "url": "https://www.scan-manga.com/17017/Howling-Blaze-The-Funeral-Flame-Blade-And-The-Immortal-Witch.html",
+      "cover": "https://static.scan-manga.com/img/manga/Howling_Blaze_The_Funeral_Flame_Blade_And_The_Immortal_Witch_1_8202.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Webtoon 2026 - Yu Shizuyu et Koko",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-hozuki-le-stoique",
       "titre": "Hozuki Le Stoique",
       "url": "https://sushiscan.net/catalogue/hozuki-le-stoique/",
@@ -28904,6 +29811,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-9495",
+      "titre": "Hyakuren no Haou to Seiyaku no Valkyria",
+      "url": "https://www.scan-manga.com/9495/Hyakuren-no-Haou-to-Seiyaku-no-Valkyria-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Hyakuren_no_Haou_to_Seiyaku_no_Valkyria_(Novel)_1_1558.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Seiichi Takayama et Yukisan",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-fcfb3ec9-147f-4d43-aaea-3a73f42c8318",
       "mangadexId": "fcfb3ec9-147f-4d43-aaea-3a73f42c8318",
       "titre": "Hyouken no Majutsushi ga Sekai wo Suberu - Sekai Saikyou no Majutsushi de Aru Shounen wa, Majutsu Gakuin ga Nyuugaku Suru",
@@ -28926,6 +29851,40 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-14907-78580",
+      "titre": "I",
+      "url": "https://www.scan-manga.com/14907-78580/I-m-a-Worthless-Stepmother-But-I-Love-My-Family-Madly.html",
+      "cover": "https://static.scan-manga.com/img/manga/I-m_a_Worthless_Stepmother_But_I_Love_My_Family_Madly_1_1113.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17220",
+      "titre": "I Accidentally Resurrected My Dead Husband",
+      "url": "https://www.scan-manga.com/17220/I-Accidentally-Resurrected-My-Dead-Husband.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Accidentally_Resurrected_My_Dead_Husband_1_7006.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-i-am-a-hero",
       "titre": "I Am A Hero",
       "url": "https://sushiscan.net/catalogue/i-am-a-hero/",
@@ -28939,6 +29898,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15638",
+      "titre": "I Am a Marine Student Obsessed by a Dark Force Navy Admiral",
+      "url": "https://www.scan-manga.com/15638/I-Am-a-Marine-Student-Obsessed-by-a-Dark-Force-Navy-Admiral.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Am_a_Marine_Student_Obsessed_by_a_Dark_Force_Navy_Admiral_1_5535.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2025 - Nyangnyeogi et Ni Kyung",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -28962,6 +29939,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-14347-65098",
+      "titre": "I Became A Flashing Genius At The Magic Academy",
+      "url": "https://www.scan-manga.com/14347-65098/I-Became-A-Flashing-Genius-At-The-Magic-Academy.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Became_A_Flashing_Genius_At_The_Magic_Academy_1_9171.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2024 - Eunmilhi et SEOU",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-i-became-a-sitter-for-the-obsessive-villains",
       "titre": "I Became A Sitter For The Obsessive Villains",
       "url": "https://sushiscan.net/catalogue/i-became-a-sitter-for-the-obsessive-villains/",
@@ -28975,6 +29970,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16447",
+      "titre": "I Became the First Prince: Legend of Sword",
+      "url": "https://www.scan-manga.com/16447/I-Became-the-First-Prince-Legend-of-Sword-s-Song.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Became_the_First_Prince_Legend_of_Sword-s_Song_1_1524.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -29178,6 +30189,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17011",
+      "titre": "I Married the Dragon I Killed",
+      "url": "https://www.scan-manga.com/17011/I-Married-the-Dragon-I-Killed.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Married_the_Dragon_I_Killed_1_8123.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-7b7ea081-437c-4b8d-9274-84b12457dea5",
       "mangadexId": "7b7ea081-437c-4b8d-9274-84b12457dea5",
       "titre": "I Married the Male Lead's Dad",
@@ -29200,6 +30229,40 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-13617-65642",
+      "titre": "I Met the Male Lead in Prison",
+      "url": "https://www.scan-manga.com/13617-65642/I-Met-the-Male-Lead-in-Prison.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Met_the_Male_Lead_in_Prison_(2023)_1_2766.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Moon Sihyun et Hyeseong",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17459",
+      "titre": "I Offered Kimchi Bowl Noodles to the Gods",
+      "url": "https://www.scan-manga.com/17459/I-Offered-Kimchi-Bowl-Noodles-to-the-Gods-Group-Chat.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Offered_Kimchi_Bowl_Noodles_to_the_Gods-_Group_Chat_1_9275.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-i-r",
       "titre": "I R",
       "url": "https://sushiscan.net/catalogue/i-r/",
@@ -29213,6 +30276,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16789",
+      "titre": "I Returned Thinking It Was the Ending, but the Genre Changed",
+      "url": "https://www.scan-manga.com/16789/I-Returned-Thinking-It-Was-the-Ending-but-the-Genre-Changed.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Returned_Thinking_It_Was_the_Ending_but_the_Genre_Changed_1_45.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -29271,6 +30352,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-11698-17331",
+      "titre": "I Will Fall With the Emperor",
+      "url": "https://www.scan-manga.com/11698-17331/I-Will-Fall-With-the-Emperor.html",
+      "cover": "https://static.scan-manga.com/img/manga/I_Will_Fall_With_the_Emperor_1_286.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -30011,6 +31110,60 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15698",
+      "titre": "Infinite Evolution Starting from Zero",
+      "url": "https://www.scan-manga.com/15698/Infinite-Evolution-Starting-from-Zero.html",
+      "cover": "https://static.scan-manga.com/img/manga/Infinite_Evolution_Starting_from_Zero_1_7111.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-11902-33249",
+      "titre": "Infinite Mage",
+      "url": "https://www.scan-manga.com/11902-33249/Infinite-Mage.html",
+      "cover": "https://static.scan-manga.com/img/manga/Infinite_Mage_1_3772.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-10844",
+      "titre": "Infinite Stratos",
+      "url": "https://www.scan-manga.com/10844/Infinite-Stratos-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Infinite_Stratos_(Novel)_1_3069.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Izuru Yumizuru et CHOCO et Okiura",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -30978,6 +32131,25 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-3508",
+      "titre": "Isekai Maou to Shoukan Shoujo Dorei Majutsu",
+      "url": "https://www.scan-manga.com/3508/Isekai-Maou-to-Shoukan-Shoujo-Dorei-Majutsu-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Isekai_Maou_to_Shoukan_Shoujo_Dorei_Majutsu_(Novel)_1_4555.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen",
+        "Isekai"
+      ],
+      "auteur": "Takahiro Tsurusaki et Yukiya Murasaki",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-eb26ab13-148d-48e1-bff4-dcf59c4986a0",
       "mangadexId": "eb26ab13-148d-48e1-bff4-dcf59c4986a0",
       "titre": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu",
@@ -31520,6 +32692,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-16595",
+      "titre": "Itoko no Onee-chan ni Amaechau?",
+      "url": "https://www.scan-manga.com/16595/Itoko-no-Onee-chan-ni-Amaechau.html",
+      "cover": "https://static.scan-manga.com/img/manga/Itoko_no_Onee-chan_ni_Amaechau_1_247.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Kyouhei Igarashi",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-its-your-world",
@@ -32539,6 +33729,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-10846",
+      "titre": "Jinrou e no Tensei, Maou no Fukukan",
+      "url": "https://www.scan-manga.com/10846/Jinrou-e-no-Tensei-Maou-no-Fukukan-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Jinrou_e_no_Tensei_Maou_no_Fukukan_(Novel)_1_1784.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Hyougetsu et Nishieda",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-ed858324-c972-4d85-be4e-3287767eb7da",
       "mangadexId": "ed858324-c972-4d85-be4e-3287767eb7da",
       "titre": "Jinsei Gyakuten - Uwaki Sare, Enzai wo Kiserareta Ore ga, Gakuen Ichi no Bishoujo ni Natsukareru",
@@ -32641,6 +33849,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-15328",
+      "titre": "Jiyujiyo",
+      "url": "https://www.scan-manga.com/15328/Jiyujiyo.html",
+      "cover": "https://static.scan-manga.com/img/manga/Jiyujiyo_1_9004.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2025 - Hyeon Dong Yong",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-jizo",
@@ -34667,6 +35893,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-17572",
+      "titre": "Kanojo no Monowasure",
+      "url": "https://www.scan-manga.com/17572/Kanojo-no-Monowasure.html",
+      "cover": "https://static.scan-manga.com/img/manga/Kanojo_no_Monowasure_1_4060.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Rikuto Koike",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-43abd2e4-cbb0-4368-aa0d-6bb2c04caf96",
       "mangadexId": "43abd2e4-cbb0-4368-aa0d-6bb2c04caf96",
       "titre": "Kanojo no Sore ni Yarareteru",
@@ -34999,6 +36243,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-5589",
+      "titre": "Kawaii dake ja nai Shikimori-san",
+      "url": "https://www.scan-manga.com/5589/Kawaii-dake-ja-nai-Shikimori-san.html",
+      "cover": "https://static.scan-manga.com/img/manga/Kawaii_dake_ja_nai_Shikimori-san_1_9405.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Keigo Maki",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -35813,6 +37075,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-1805-54398",
+      "titre": "Kingdom",
+      "url": "https://www.scan-manga.com/1805-54398/Kingdom.html",
+      "cover": "https://static.scan-manga.com/img/manga/Kingdom_1_1540.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Yasuhisa Hara",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-kingdom",
       "titre": "Kingdom",
       "url": "https://sushiscan.net/catalogue/kingdom/",
@@ -36140,6 +37420,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-15467",
+      "titre": "Koko Jidai ni Gomandatta Jou sama to no Dousei Seikatsu wa Igaito Igokochi ga Warukunai",
+      "url": "https://www.scan-manga.com/15467/Koko-Jidai-ni-Gomandatta-Jou-sama-to-no-Dousei-Seikatsu-wa-Igaito-Igokochi-ga-Warukunai.html",
+      "cover": "https://static.scan-manga.com/img/manga/Koko_Jidai_ni_Gomandatta_Jou_sama_to_no_Dousei_Seikatsu_wa_Igaito_Igokochi_ga_Warukunai_1_9912.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Misoneta Dozaemon et Ritsu Togawa et Yugaa et &#12518;&#12540;&#12461;&#12354;&#12365;&#12425;",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-50cb0480-1baf-4c63-b8c4-0145d1f1cd5e",
       "mangadexId": "50cb0480-1baf-4c63-b8c4-0145d1f1cd5e",
       "titre": "Koko wa Ima kara Rinri desu.",
@@ -36321,6 +37619,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-10227",
+      "titre": "Kono Kaisha ni Suki na Hito ga Imasu",
+      "url": "https://www.scan-manga.com/10227/Kono-Kaisha-ni-Suki-na-Hito-ga-Imasu.html",
+      "cover": "https://static.scan-manga.com/img/manga/Kono_Kaisha_ni_Suki_na_Hito_ga_Imasu_1_7910.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Akamaru Enomoto",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "mdx-fbc8e1e4-cba6-48ec-b828-d613fe3d93a6",
@@ -36975,6 +38291,22 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-17581",
+      "titre": "L",
+      "url": "https://www.scan-manga.com/17581/L-entaille-de-Pluie-Dans-les-Nuages.html",
+      "cover": "https://static.scan-manga.com/img/manga/L-entaille_de_Pluie_Dans_les_Nuages_1_6714.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-la-balade-de-lobo",
@@ -42522,6 +43854,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17565",
+      "titre": "Learning Late After Losing Love",
+      "url": "https://www.scan-manga.com/17565/Learning-Late-After-Losing-Love.html",
+      "cover": "https://static.scan-manga.com/img/manga/Learning_Late_After_Losing_Love_1_2161.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-lechappee-belle-hicks",
       "titre": "Lechappee Belle Hicks",
       "url": "https://sushiscan.net/catalogue/lechappee-belle-hicks/",
@@ -42583,6 +43933,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14951-07895",
+      "titre": "Legendary Hero Is an Academy Honors Student",
+      "url": "https://www.scan-manga.com/14951-07895/Legendary-Hero-Is-an-Academy-Honors-Student.html",
+      "cover": "https://static.scan-manga.com/img/manga/Legendary_Hero_Is_an_Academy_Honors_Student_1_376.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -46714,6 +48082,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16894",
+      "titre": "Lost in Translation",
+      "url": "https://www.scan-manga.com/16894/Lost-in-Translation.html",
+      "cover": "https://static.scan-manga.com/img/manga/Lost_in_Translation_1_3270.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2020 - Jjolee",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-lost-planet-first-colony",
       "titre": "Lost Planet First Colony",
       "url": "https://sushiscan.net/catalogue/lost-planet-first-colony/",
@@ -47406,6 +48792,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-15101",
+      "titre": "Luna Knight",
+      "url": "https://www.scan-manga.com/15101/Luna-Knight.html",
+      "cover": "https://static.scan-manga.com/img/manga/Luna_Knight_1_5659.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Hiru Morino",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-lunatic-lovers",
       "titre": "Lunatic Lovers",
       "url": "https://sushiscan.net/catalogue/lunatic-lovers/",
@@ -47968,6 +49372,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-7206",
+      "titre": "Magic Emperor",
+      "url": "https://www.scan-manga.com/7206/Magic-Emperor.html",
+      "cover": "https://static.scan-manga.com/img/manga/Magic_Emperor_1_2392.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2019 - Wuer Manhua et Ye Xiao",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-magic-emperor",
       "titre": "Magic Emperor",
       "url": "https://sushiscan.net/catalogue/magic-emperor/",
@@ -48226,6 +49648,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-16548",
+      "titre": "Mahou Shoujo Jihen",
+      "url": "https://www.scan-manga.com/16548/Mahou-Shoujo-Jihen.html",
+      "cover": "https://static.scan-manga.com/img/manga/Mahou_Shoujo_Jihen_1_2217.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Zero Akabane",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-maid-sama",
@@ -48629,6 +50069,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14566",
+      "titre": "Mane Mane Nichi Nichi",
+      "url": "https://www.scan-manga.com/14566/Mane-Mane-Nichi-Nichi.html",
+      "cover": "https://static.scan-manga.com/img/manga/Mane_Mane_Nichi_Nichi_1_4473.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Souichirou Yamamoto",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -49310,6 +50768,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-15305",
+      "titre": "Martial Evolution: Start by Awakening the King of Monsters",
+      "url": "https://www.scan-manga.com/15305/Martial-Evolution-Start-by-Awakening-the-King-of-Monsters.html",
+      "cover": "https://static.scan-manga.com/img/manga/Martial_Evolution_Start_by_Awakening_the_King_of_Monsters_1_6102.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2025 - Liang Tao Jin Manhua",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-marvel-2-in-one",
       "titre": "Marvel 2 In One",
       "url": "https://sushiscan.net/catalogue/marvel-2-in-one/",
@@ -49799,6 +51275,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17427",
+      "titre": "Mechanic: Slayer",
+      "url": "https://www.scan-manga.com/17427/Mechanic-Slayer.html",
+      "cover": "https://static.scan-manga.com/img/manga/Mechanic_Slayer_1_911.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-medaka-box",
       "titre": "Medaka Box",
       "url": "https://sushiscan.net/catalogue/medaka-box/",
@@ -49828,6 +51322,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17501",
+      "titre": "Medusa Dorei o Katta",
+      "url": "https://www.scan-manga.com/17501/Medusa-Dorei-o-Katta.html",
+      "cover": "https://static.scan-manga.com/img/manga/Medusa_Dorei_o_Katta_1_9398.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2023 - Tsuniya Kuga",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -51249,6 +52761,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-8442-34090",
+      "titre": "Mokushiroku no Yonkishi",
+      "url": "https://www.scan-manga.com/8442-34090/Mokushiroku-no-Yonkishi.html",
+      "cover": "https://static.scan-manga.com/img/manga/Mokushiroku_no_Yonkishi_1_2605.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Nakaba Suzuki",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-molang",
       "titre": "Molang",
       "url": "https://sushiscan.net/catalogue/molang/",
@@ -51717,6 +53247,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-3923",
+      "titre": "Monster no Goshujin-sama",
+      "url": "https://www.scan-manga.com/3923/Monster-no-Goshujin-sama-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Monster_no_Goshujin-sama_(Novel)_1_935.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Minto Higure et Napo",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-monster-society",
       "titre": "Monster Society",
       "url": "https://sushiscan.net/catalogue/monster-society/",
@@ -51746,6 +53294,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17369",
+      "titre": "Monster Streaming Star",
+      "url": "https://www.scan-manga.com/17369/Monster-Streaming-Star.html",
+      "cover": "https://static.scan-manga.com/img/manga/Monster_Streaming_Star_1_8088.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -52029,6 +53595,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-15043-51990",
+      "titre": "Mount Hua Sect",
+      "url": "https://www.scan-manga.com/15043-51990/Mount-Hua-Sect-s-Genius-Phantom-Swordsman.html",
+      "cover": "https://static.scan-manga.com/img/manga/Mount_Hua_Sect-s_Genius_Phantom_Swordsman_1_3808.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-moving-forward",
       "titre": "Moving Forward",
       "url": "https://sushiscan.net/catalogue/moving-forward/",
@@ -52233,6 +53815,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-7676-38512",
+      "titre": "Murim Login",
+      "url": "https://www.scan-manga.com/7676-38512/Murim-Login.html",
+      "cover": "https://static.scan-manga.com/img/manga/Murim_Login_1_4830.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -52691,6 +54291,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-4135-42723",
+      "titre": "My House is a Magic Power Spot - Just by Living there I Become the Strongest in the World",
+      "url": "https://www.scan-manga.com/4135-42723/My-House-is-a-Magic-Power-Spot-Just-by-Living-there-I-Become-the-Strongest-in-the-World-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/My_House_is_a_Magic_Power_Spot_-_Just_by_Living_there_I_Become_the_Strongest_in_the_World_(Novel)_1_1367.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Amaui Shiroichi et Tetsuhiro Nabeshima",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-my-little-pony",
       "titre": "My Little Pony",
       "url": "https://sushiscan.net/catalogue/my-little-pony/",
@@ -52982,6 +54600,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-10729",
+      "titre": "My Wife is from a Thousand Years Ago",
+      "url": "https://www.scan-manga.com/10729/My-Wife-is-from-a-Thousand-Years-Ago.html",
+      "cover": "https://static.scan-manga.com/img/manga/My_Wife_is_from_a_Thousand_Years_Ago_1_5144.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-mynoghra-annonciateur-de-lapocalypse",
       "titre": "Mynoghra Annonciateur De Lapocalypse",
       "url": "https://sushiscan.net/catalogue/mynoghra-annonciateur-de-lapocalypse/",
@@ -53259,6 +54895,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17226",
+      "titre": "Nanatousei wo Mitsukete",
+      "url": "https://www.scan-manga.com/17226/Nanatousei-wo-Mitsukete.html",
+      "cover": "https://static.scan-manga.com/img/manga/Nanatousei_wo_Mitsukete_1_643.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Sango Honda",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-nancy-in-hell",
       "titre": "Nancy In Hell",
       "url": "https://sushiscan.net/catalogue/nancy-in-hell/",
@@ -53355,6 +55009,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-7149-19695",
+      "titre": "Nano Machine",
+      "url": "https://www.scan-manga.com/7149-19695/Nano-Machine.html",
+      "cover": "https://static.scan-manga.com/img/manga/Nano_Machine_1_5615.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-nano-machine",
@@ -53549,6 +55221,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-13018-39112",
+      "titre": "Necromancer",
+      "url": "https://www.scan-manga.com/13018-39112/Necromancer-s-Evolutionary-Traits.html",
+      "cover": "https://static.scan-manga.com/img/manga/Necromancer-s_Evolutionary_Traits_1_9492.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-necromancer",
       "titre": "Necromancer",
       "url": "https://sushiscan.net/catalogue/necromancer/",
@@ -53562,6 +55250,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-13429-46470",
+      "titre": "Necromancer Academy and the Genius Summoner",
+      "url": "https://www.scan-manga.com/13429-46470/Necromancer-Academy-and-the-Genius-Summoner.html",
+      "cover": "https://static.scan-manga.com/img/manga/Necromancer_Academy_and_the_Genius_Summoner_1_52.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -54484,6 +56190,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-15403",
+      "titre": "Nito no Joreishi",
+      "url": "https://www.scan-manga.com/15403/Nito-no-Joreishi.html",
+      "cover": "https://static.scan-manga.com/img/manga/Nito_no_Joreishi_1_7876.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Hiromi Ichikawa",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-30eb9ee7-4cfe-4036-95f9-4aac5e05b505",
       "mangadexId": "30eb9ee7-4cfe-4036-95f9-4aac5e05b505",
       "titre": "Nito no Taida na Isekai Shoukougun ~Saijaku Shoku \"Healer\" nanoni Saikyou wa Cheat desu ka?~",
@@ -54569,6 +56293,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17580",
+      "titre": "No Uploads Today",
+      "url": "https://www.scan-manga.com/17580/No-Uploads-Today.html",
+      "cover": "https://static.scan-manga.com/img/manga/No_Uploads_Today_1_675.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Webtoon 2025 - Hutari et God Life",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -54697,6 +56439,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17079",
+      "titre": "Non Tua",
+      "url": "https://www.scan-manga.com/17079/Non-Tua.html",
+      "cover": "https://static.scan-manga.com/img/manga/Non_Tua_1_8927.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2025 - Na Yun Hui",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -55758,6 +57518,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17152",
+      "titre": "Omega Detective",
+      "url": "https://www.scan-manga.com/17152/Omega-Detective-s-Night-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Omega_Detective-s_Night_(Novel)_1_8039.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-9a414441-bbad-43f1-a3a7-dc262ca790a3",
       "mangadexId": "9a414441-bbad-43f1-a3a7-dc262ca790a3",
       "titre": "Omniscient Reader's Viewpoint",
@@ -55899,6 +57675,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-391-93201",
+      "titre": "One Piece",
+      "url": "https://www.scan-manga.com/391-93201/One-Piece.html",
+      "cover": "https://static.scan-manga.com/img/manga/One_Piece_1_1506.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Eiichiro Oda",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-one-piece",
       "titre": "One Piece",
       "url": "https://sushiscan.net/catalogue/one-piece/",
@@ -55976,6 +57770,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-3174-59141",
+      "titre": "One Punch Man",
+      "url": "https://www.scan-manga.com/3174-59141/One-Punch-Man.html",
+      "cover": "https://static.scan-manga.com/img/manga/Onepunch-Man_1_7295.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "One et Yuusuke Murata",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -56540,6 +58352,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-15310",
+      "titre": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
+      "url": "https://www.scan-manga.com/15310/Osoraku-Kanojo-wa-Ore-no-Aniki-wo-Neratteru.html",
+      "cover": "https://static.scan-manga.com/img/manga/Osoraku_Kanojo_wa_Ore_no_Aniki_wo_Neratteru_1_7280.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Maruno Ise",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-ee96e2b7-9af2-4864-9656-649f4d3b6fec",
       "mangadexId": "ee96e2b7-9af2-4864-9656-649f4d3b6fec",
       "titre": "Otaku ni Yasashii Gal wa Inai!?",
@@ -56680,6 +58510,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-16537",
+      "titre": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken: After The Rain",
+      "url": "https://www.scan-manga.com/16537/Otonari-no-Tenshi-sama-ni-Itsunomanika-Dame-Ningen-ni-Sareteita-Ken-After-The-Rain.html",
+      "cover": "https://static.scan-manga.com/img/manga/Otonari_no_Tenshi-sama_ni_Itsunomanika_Dame_Ningen_ni_Sareteita_Ken_After_The_Rain_1_524.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Saekisan et Puyo",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-our-colorful-days",
@@ -57343,6 +59191,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17582",
+      "titre": "Peak Pulse",
+      "url": "https://www.scan-manga.com/17582/Peak-Pulse.html",
+      "cover": "https://static.scan-manga.com/img/manga/Peak_Pulse_1_2328.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2024 - Choe Namsae",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-peche-mortel",
       "titre": "Peche Mortel",
       "url": "https://sushiscan.net/catalogue/peche-mortel/",
@@ -57503,6 +59369,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16960",
+      "titre": "Perfect Enemy",
+      "url": "https://www.scan-manga.com/16960/Perfect-Enemy.html",
+      "cover": "https://static.scan-manga.com/img/manga/Perfect_Enemy_1_5139.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Scarlett et &#23433;&#22958;&#34183;",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-perfect-world",
       "titre": "Perfect World",
       "url": "https://sushiscan.net/catalogue/perfect-world/",
@@ -57516,6 +59400,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16305",
+      "titre": "Permanently One HP, Yet I",
+      "url": "https://www.scan-manga.com/16305/Permanently-One-HP-Yet-I-m-Still-Invincible.html",
+      "cover": "https://static.scan-manga.com/img/manga/Permanently_One_HP_Yet_I-m_Still_Invincible_1_1283.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -57708,6 +59608,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-11897-04381",
+      "titre": "Pick Me Up!",
+      "url": "https://www.scan-manga.com/11897-04381/Pick-Me-Up.html",
+      "cover": "https://static.scan-manga.com/img/manga/Pick_Me_Up_1_356.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -57948,6 +59866,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-8637-99022",
+      "titre": "Player Who Can",
+      "url": "https://www.scan-manga.com/8637-99022/Player-Who-Can-t-Level-Up.html",
+      "cover": "https://static.scan-manga.com/img/manga/Player_Who_Can-t_Level_Up_1_6585.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -58809,6 +60743,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16336",
+      "titre": "Psychopath in Murim",
+      "url": "https://www.scan-manga.com/16336/Psychopath-in-Murim.html",
+      "cover": "https://static.scan-manga.com/img/manga/Psychopath_in_Murim_1_2030.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-psyren",
       "titre": "Psyren",
       "url": "https://sushiscan.net/catalogue/psyren/",
@@ -59321,6 +61273,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-12145",
+      "titre": "Radiation House",
+      "url": "https://www.scan-manga.com/12145/Radiation-House.html",
+      "cover": "https://static.scan-manga.com/img/manga/Radiation_House_1_6602.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Tomohiro Yokomaku et Taishi Mori",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-ragna-crimson",
       "titre": "Ragna Crimson",
       "url": "https://sushiscan.net/catalogue/ragna-crimson/",
@@ -59391,6 +61361,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-16013-99474",
+      "titre": "Raising Villains the Right Way",
+      "url": "https://www.scan-manga.com/16013-99474/Raising-Villains-the-Right-Way.html",
+      "cover": "https://static.scan-manga.com/img/manga/Raising_Villains_the_Right_Way_1_7851.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-raison-et-sentiments",
       "titre": "Raison Et Sentiments",
       "url": "https://sushiscan.net/catalogue/raison-et-sentiments/",
@@ -59431,6 +61419,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-16542",
+      "titre": "Rakuen wo Mezashite",
+      "url": "https://www.scan-manga.com/16542/Rakuen-wo-Mezashite.html",
+      "cover": "https://static.scan-manga.com/img/manga/Rakuen_wo_Mezashite_1_3602.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Fumiko Fumi",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-random-walk",
       "titre": "Random Walk",
       "url": "https://sushiscan.net/catalogue/random-walk/",
@@ -59460,6 +61466,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-9509-27350",
+      "titre": "Ranker",
+      "url": "https://www.scan-manga.com/9509-27350/Ranker-s-Return-Remake.html",
+      "cover": "https://static.scan-manga.com/img/manga/Ranker-s_Return_(Remake)_1_4477.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -59777,6 +61799,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-11215-33742",
+      "titre": "Reaper of the Drifting Moon",
+      "url": "https://www.scan-manga.com/11215-33742/Reaper-of-the-Drifting-Moon.html",
+      "cover": "https://static.scan-manga.com/img/manga/Reaper_of_the_Drifting_Moon_1_588.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-rebels-la-naissance-du-reve",
       "titre": "Rebels La Naissance Du Reve",
       "url": "https://sushiscan.net/catalogue/rebels-la-naissance-du-reve/",
@@ -59806,6 +61846,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-10047",
+      "titre": "Rebirth of the Supreme Celestial Being",
+      "url": "https://www.scan-manga.com/10047/Rebirth-of-the-Supreme-Celestial-Being-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Rebirth_of_the_Supreme_Celestial_Being_(Novel)_1_3915.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Bing Tang Lian Zi Geng",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -60103,6 +62161,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14731-01183",
+      "titre": "Regressing as the Reincarnated Bastard of the Sword Clan",
+      "url": "https://www.scan-manga.com/14731-01183/Regressing-as-the-Reincarnated-Bastard-of-the-Sword-Clan.html",
+      "cover": "https://static.scan-manga.com/img/manga/Regressing_as_the_Reincarnated_Bastard_of_the_Sword_Clan_1_5307.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-reign-of-the-seven-spellblades",
       "titre": "Reign Of The Seven Spellblades",
       "url": "https://sushiscan.net/catalogue/reign-of-the-seven-spellblades/",
@@ -60135,6 +62211,40 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14713-14251",
+      "titre": "Reincarnated as a Genius Prodigy of a Prestigious Family",
+      "url": "https://www.scan-manga.com/14713-14251/Reincarnated-as-a-Genius-Prodigy-of-a-Prestigious-Family.html",
+      "cover": "https://static.scan-manga.com/img/manga/Reincarnated_as_a_Genius_Prodigy_of_a_Prestigious_Family_1_600.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2024 - Cho Hyeonji et Peullaiseu",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16224",
+      "titre": "Reincarnated as the Grand Duke",
+      "url": "https://www.scan-manga.com/16224/Reincarnated-as-the-Grand-Duke-s-Third-Son.html",
+      "cover": "https://static.scan-manga.com/img/manga/Reincarnated_as_the_Grand_Duke-s_Third_Son_1_2884.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-d3731564-c453-4486-b24e-567a3ad3bc2e",
       "mangadexId": "d3731564-c453-4486-b24e-567a3ad3bc2e",
       "titre": "Reincarnated as the Piggy Duke: This Time I'm Gonna Tell Her How I Feel!",
@@ -60157,6 +62267,40 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-9511-93524",
+      "titre": "Reincarnation of the Suicidal Battle God",
+      "url": "https://www.scan-manga.com/9511-93524/Reincarnation-of-the-Suicidal-Battle-God.html",
+      "cover": "https://static.scan-manga.com/img/manga/Reincarnation_of_the_Suicidal_Battle_God_1_9216.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2021 - Blue-Deep",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16231-86838",
+      "titre": "Reincarnator",
+      "url": "https://www.scan-manga.com/16231-86838/Reincarnator-s-Stream.html",
+      "cover": "https://static.scan-manga.com/img/manga/Reincarnator-s_Stream_1_2093.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-reine-degypte",
@@ -60460,6 +62604,60 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-15439",
+      "titre": "Return of the Calamity-Class Death Knight",
+      "url": "https://www.scan-manga.com/15439/Return-of-the-Calamity-Class-Death-Knight.html",
+      "cover": "https://static.scan-manga.com/img/manga/Return_of_the_Calamity-Class_Death_Knight_1_2135.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-12682-25930",
+      "titre": "Return of the Iron-Blooded Hound",
+      "url": "https://www.scan-manga.com/12682-25930/Return-of-the-Iron-Blooded-Hound.html",
+      "cover": "https://static.scan-manga.com/img/manga/Return_of_the_Iron-Blooded_Hound_1_6537.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-9508-35079",
+      "titre": "Return of the Mad Demon",
+      "url": "https://www.scan-manga.com/9508-35079/Return-of-the-Mad-Demon.html",
+      "cover": "https://static.scan-manga.com/img/manga/Return_of_the_Mad_Demon_1_6505.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-return-of-the-sss-class-ranker",
@@ -61942,6 +64140,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-6267",
+      "titre": "Saikyou Mahoushi no Inton Keikaku",
+      "url": "https://www.scan-manga.com/6267/Saikyou-Mahoushi-no-Inton-Keikaku-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Saikyou_Mahoushi_no_Inton_Keikaku_(Novel)_1_9188.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Ruria Miyuki et Izushiro",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-078309e3-40cc-4584-822e-ad4577336d58",
       "mangadexId": "078309e3-40cc-4584-822e-ad4577336d58",
       "titre": "Saikyou no Madoshi. Hisa ni Ya wo Ukete Shimatta no de Inaka no Eihei ni Naru",
@@ -62339,6 +64555,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14255",
+      "titre": "Salvos (A Monster Evolution LitRPG)",
+      "url": "https://www.scan-manga.com/14255/Salvos-A-Monster-Evolution-LitRPG.html",
+      "cover": "https://static.scan-manga.com/img/manga/Salvos_(A_Monster_Evolution_LitRPG)_1_5671.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "MelasDelta et KP Comics Studios",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-sambre",
       "titre": "Sambre",
       "url": "https://sushiscan.net/catalogue/sambre/",
@@ -62352,6 +64586,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14412-17407",
+      "titre": "Sami Plays the Game",
+      "url": "https://www.scan-manga.com/14412-17407/Sami-Plays-the-Game.html",
+      "cover": "https://static.scan-manga.com/img/manga/Sami_Plays_the_Game_1_8113.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2024 - Eun-Young Kang",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -62560,6 +64812,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16728",
+      "titre": "Sand Mage of the Burnt Desert",
+      "url": "https://www.scan-manga.com/16728/Sand-Mage-of-the-Burnt-Desert.html",
+      "cover": "https://static.scan-manga.com/img/manga/Sand_Mage_of_the_Burnt_Desert_1_4029.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -64483,6 +66753,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-13840",
+      "titre": "Seven Sleeping Beauties",
+      "url": "https://www.scan-manga.com/13840/Seven-Sleeping-Beauties.html",
+      "cover": "https://static.scan-manga.com/img/manga/Seven_Sleeping_Beauties_1_1065.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Fiok Lee",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-seven-to-eternity",
       "titre": "Seven To Eternity",
       "url": "https://sushiscan.net/catalogue/seven-to-eternity/",
@@ -64608,6 +66896,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17015",
+      "titre": "Shadow Slave",
+      "url": "https://www.scan-manga.com/17015/Shadow-Slave.html",
+      "cover": "https://static.scan-manga.com/img/manga/Shadow_Slave_1_1155.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Webtoon 2026 - Guiltythree",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -65744,6 +68050,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14985-11529",
+      "titre": "Shut Up, Evil Dragon! I Don",
+      "url": "https://www.scan-manga.com/14985-11529/Shut-Up-Evil-Dragon-I-Don-t-Want-to-Raise-a-Child-With-You-Anymore.html",
+      "cover": "https://static.scan-manga.com/img/manga/Shut_Up_Evil_Dragon_I_Don-t_Want_to_Raise_a_Child_With_You_Anymore_1_8814.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-d41fe947-2e33-4b26-ac29-abc70fb08edb",
       "mangadexId": "d41fe947-2e33-4b26-ac29-abc70fb08edb",
       "titre": "Shut Up, Malevolent Dragon! I Don’t Want to Have Any More Children With You",
@@ -66810,6 +69132,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16684",
+      "titre": "Solo EX-Rank Summoner",
+      "url": "https://www.scan-manga.com/16684/Solo-EX-Rank-Summoner.html",
+      "cover": "https://static.scan-manga.com/img/manga/Solo_EX-Rank_Summoner_1_1046.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-32d76d19-8a05-4db0-9fc2-e0b0648fe9d0",
       "mangadexId": "32d76d19-8a05-4db0-9fc2-e0b0648fe9d0",
       "titre": "Solo Leveling",
@@ -66869,6 +69209,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-12659-93451",
+      "titre": "Solo Leveling: Ragnarok",
+      "url": "https://www.scan-manga.com/12659-93451/Solo-Leveling-Ragnarok-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Solo_Leveling_Ragnarok_(Novel)_1_646.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Daul",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-solo-lyra",
       "titre": "Solo Lyra",
       "url": "https://sushiscan.net/catalogue/solo-lyra/",
@@ -66898,6 +69256,42 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-9474-57843",
+      "titre": "Solo Max-Level Newbie",
+      "url": "https://www.scan-manga.com/9474-57843/Solo-Max-Level-Newbie.html",
+      "cover": "https://static.scan-manga.com/img/manga/Solo_Max-Level_Newbie_1_781.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17291",
+      "titre": "Solo Swordmaster",
+      "url": "https://www.scan-manga.com/17291/Solo-Swordmaster.html",
+      "cover": "https://static.scan-manga.com/img/manga/Solo_Swordmaster_1_9056.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -66994,6 +69388,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16662",
+      "titre": "Sonnet of Dawn",
+      "url": "https://www.scan-manga.com/16662/Sonnet-of-Dawn.html",
+      "cover": "https://static.scan-manga.com/img/manga/Sonnet_of_Dawn_1_9441.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2026 - Dokdo et Gomcookie",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -68413,6 +70825,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-3481",
+      "titre": "Star Martial God Technique",
+      "url": "https://www.scan-manga.com/3481/Star-Martial-God-Technique.html",
+      "cover": "https://static.scan-manga.com/img/manga/Star_Martial_God_Technique_1_8480.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2016 - Mad Snail",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-star-pilot",
       "titre": "Star Pilot",
       "url": "https://sushiscan.net/catalogue/star-pilot/",
@@ -68925,6 +71355,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-13360-69449",
+      "titre": "Star-Embracing Swordmaster",
+      "url": "https://www.scan-manga.com/13360-69449/Star-Embracing-Swordmaster.html",
+      "cover": "https://static.scan-manga.com/img/manga/Star-Embracing_Swordmaster_1_500.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2023 - Juno et Q10 et Hong Daeui",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-starbarbares",
       "titre": "Starbarbares",
       "url": "https://sushiscan.net/catalogue/starbarbares/",
@@ -69402,6 +71850,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17166",
+      "titre": "Stuck in Class With the Crazy Male Leads",
+      "url": "https://www.scan-manga.com/17166/Stuck-in-Class-With-the-Crazy-Male-Leads.html",
+      "cover": "https://static.scan-manga.com/img/manga/Stuck_in_Class_With_the_Crazy_Male_Leads_1_5732.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -70391,6 +72857,60 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-15552-29666",
+      "titre": "Surviving as a Barbarian in a Fantasy World",
+      "url": "https://www.scan-manga.com/15552-29666/Surviving-as-a-Barbarian-in-a-Fantasy-World.html",
+      "cover": "https://static.scan-manga.com/img/manga/Surviving_as_a_Barbarian_in_a_Fantasy_World_1_9630.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14725-08138",
+      "titre": "Surviving as a Genius on Borrowed Time",
+      "url": "https://www.scan-manga.com/14725-08138/Surviving-as-a-Genius-on-Borrowed-Time.html",
+      "cover": "https://static.scan-manga.com/img/manga/Surviving_as_a_Genius_on_Borrowed_Time_1_5759.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17518",
+      "titre": "Surviving the Northern Front",
+      "url": "https://www.scan-manga.com/17518/Surviving-the-Northern-Front.html",
+      "cover": "https://static.scan-manga.com/img/manga/Surviving_the_Northern_Front_1_9065.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-survivre-a-ses-parents-toxiques",
       "titre": "Survivre A Ses Parents Toxiques",
       "url": "https://sushiscan.net/catalogue/survivre-a-ses-parents-toxiques/",
@@ -70583,6 +73103,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14522",
+      "titre": "Sword Art Online - Re: Aincrad",
+      "url": "https://www.scan-manga.com/14522/Sword-Art-Online-Re-Aincrad.html",
+      "cover": "https://static.scan-manga.com/img/manga/Sword_Art_Online_-_Re_Aincrad_1_7264.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Reki Kawahara et Mito Satou et KIMI",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-sword-of-the-demon-hunter",
       "titre": "Sword Of The Demon Hunter",
       "url": "https://sushiscan.net/catalogue/sword-of-the-demon-hunter/",
@@ -70596,6 +73134,40 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16311-21439",
+      "titre": "Sword-Devouring Swordmaster",
+      "url": "https://www.scan-manga.com/16311-21439/Sword-Devouring-Swordmaster.html",
+      "cover": "https://static.scan-manga.com/img/manga/Sword-Devouring_Swordmaster_1_4949.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2025 - Yang Ming et Real Culprit",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-10834-12372",
+      "titre": "Swordmaster",
+      "url": "https://www.scan-manga.com/10834-12372/Swordmaster-s-Youngest-Son.html",
+      "cover": "https://static.scan-manga.com/img/manga/Swordmaster-s_Youngest_Son_1_4714.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -71043,6 +73615,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-14440-04929",
+      "titre": "Tears on a Withered Flower",
+      "url": "https://www.scan-manga.com/14440-04929/Tears-on-a-Withered-Flower.html",
+      "cover": "https://static.scan-manga.com/img/manga/Tears_on_a_Withered_Flower_1_7967.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2024 - Gae",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-tech-jacket",
@@ -71784,6 +74374,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-2475-40959",
+      "titre": "Tensei Shitara Slime Datta Ken",
+      "url": "https://www.scan-manga.com/2475-40959/Tensei-Shitara-Slime-Datta-Ken.html",
+      "cover": "https://static.scan-manga.com/img/manga/Tensei_Shitara_Slime_Datta_Ken_1_5317.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Fuse et Taiki Kawakami",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-8280b28c-aeff-4f89-ac99-a4c783e14782",
       "mangadexId": "8280b28c-aeff-4f89-ac99-a4c783e14782",
       "titre": "Tensei Shite High Elf ni Narimashitaga, Slow Life wa 120-nen de Akimashita - Highelf with a Long Life",
@@ -71917,6 +74525,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17062",
+      "titre": "Teto X Egen",
+      "url": "https://www.scan-manga.com/17062/Teto-X-Egen.html",
+      "cover": "https://static.scan-manga.com/img/manga/Teto_X_Egen_1_4799.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2026 - Ilulida et H2J",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -72256,6 +74882,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16580",
+      "titre": "The Absolute",
+      "url": "https://www.scan-manga.com/16580/The-Absolute-s-Modern-Life.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Absolute-s_Modern_Life_1_3879.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-activity",
       "titre": "The Activity",
       "url": "https://sushiscan.net/catalogue/the-activity/",
@@ -72427,6 +75069,42 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16896",
+      "titre": "The Avenging Assassin Doll",
+      "url": "https://www.scan-manga.com/16896/The-Avenging-Assassin-Doll.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Avenging_Assassin_Doll_1_4725.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Juugani Subesubeman et OIO et TOON8",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17021",
+      "titre": "The Baddest Villainess is Back",
+      "url": "https://www.scan-manga.com/17021/The-Baddest-Villainess-is-Back.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Baddest_Villainess_is_Back_1_3410.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-batmans-grave",
       "titre": "The Batmans Grave",
       "url": "https://sushiscan.net/catalogue/the-batmans-grave/",
@@ -72504,6 +75182,24 @@
       "lecteurIntegre": true
     },
     {
+      "id": "sm-14514-22097",
+      "titre": "The Best Childhood Friend in the World",
+      "url": "https://www.scan-manga.com/14514-22097/The-Best-Childhood-Friend-in-the-World.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Best_Childhood_Friend_in_the_World_1_6427.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Doo Boo et Min Yong-ki et Ubilam et Elgar",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-boys-edition-deluxe",
       "titre": "The Boys Edition Deluxe",
       "url": "https://sushiscan.net/catalogue/the-boys-edition-deluxe/",
@@ -72549,6 +75245,42 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15653",
+      "titre": "The Butcher Blade That Pierces All Realms",
+      "url": "https://www.scan-manga.com/15653/The-Butcher-Blade-That-Pierces-All-Realms.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Butcher_Blade_That_Pierces_All_Realms_1_5552.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "&#28784;&#22103;_Lp4hbt",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14060-92418",
+      "titre": "The Chaotic God of Extraordinary Strength",
+      "url": "https://www.scan-manga.com/14060-92418/The-Chaotic-God-of-Extraordinary-Strength.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Chaotic_God_of_Extraordinary_Strength_1_5570.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -72600,6 +75332,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16356-04471",
+      "titre": "The Crown I Will Seize",
+      "url": "https://www.scan-manga.com/16356-04471/The-Crown-I-Will-Seize.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Crown_I_Will_Seize_1_4695.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-dangers-in-my-heart",
       "titre": "The Dangers In My Heart",
       "url": "https://sushiscan.net/catalogue/the-dangers-in-my-heart/",
@@ -72613,6 +75363,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15400",
+      "titre": "The Dark Swordsman Returns",
+      "url": "https://www.scan-manga.com/15400/The-Dark-Swordsman-Returns.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Dark_Swordsman_Returns_1_531.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -72661,6 +75429,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15575",
+      "titre": "The Demonic Cult Instructor Returns",
+      "url": "https://www.scan-manga.com/15575/The-Demonic-Cult-Instructor-Returns.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Demonic_Cult_Instructor_Returns_1_5329.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -72744,6 +75530,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17578",
+      "titre": "The Egg Project",
+      "url": "https://www.scan-manga.com/17578/The-Egg-Project.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Egg_Project_1_1591.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2025 - amyahue!",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-elusive-samurai",
       "titre": "The Elusive Samurai",
       "url": "https://sushiscan.net/catalogue/the-elusive-samurai/",
@@ -72789,6 +75593,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14895",
+      "titre": "The Eve Festival",
+      "url": "https://www.scan-manga.com/14895/The-Eve-Festival.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Eve_Festival_1_4326.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2020 - Yaggug",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -72920,6 +75742,42 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16771",
+      "titre": "The Forgotten Field",
+      "url": "https://www.scan-manga.com/16771/The-Forgotten-Field.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Forgotten_Field_1_4044.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2026 - Soo-ji Kim et Spoon",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17380",
+      "titre": "The Genius Knight of a Fallen Race",
+      "url": "https://www.scan-manga.com/17380/The-Genius-Knight-of-a-Fallen-Race.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Genius_Knight_of_a_Fallen_Race_1_7594.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-gentlemens-alliance-cross",
       "titre": "The Gentlemens Alliance Cross",
       "url": "https://sushiscan.net/catalogue/the-gentlemens-alliance-cross/",
@@ -72968,6 +75826,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16591",
+      "titre": "The Glutton: Devourer of Kings",
+      "url": "https://www.scan-manga.com/16591/The-Glutton-Devourer-of-Kings.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Glutton_1_9899.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-god-of-high-school",
       "titre": "The God Of High School",
       "url": "https://sushiscan.net/catalogue/the-god-of-high-school/",
@@ -72981,6 +75857,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-13170-91398",
+      "titre": "The God of War Who Regressed to Level 2",
+      "url": "https://www.scan-manga.com/13170-91398/The-God-of-War-Who-Regressed-to-Level-2.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_God_of_War_Who_Regressed_to_Level_2_1_3030.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2023 - Yeom-Bi et Yoon-Gu Lee",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -73032,6 +75926,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16702",
+      "titre": "The Grand Duke Opened His Eyes in a Strange Place",
+      "url": "https://www.scan-manga.com/16702/The-Grand-Duke-Opened-His-Eyes-in-a-Strange-Place.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Grand_Duke_Opened_His_Eyes_in_a_Strange_Place_1_8026.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-greatest-estate-developer",
       "titre": "The Greatest Estate Developer",
       "url": "https://sushiscan.net/catalogue/the-greatest-estate-developer/",
@@ -73061,6 +75973,56 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-9279-83874",
+      "titre": "The Heavenly Demon Can",
+      "url": "https://www.scan-manga.com/9279-83874/The-Heavenly-Demon-Can-t-Live-a-Normal-Life.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Heavenly_Demon_Can-t_Live_a_Normal_Life_1_8919.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17329",
+      "titre": "The Hero",
+      "url": "https://www.scan-manga.com/17329/The-Hero-s-Millionth-Regression.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Hero-s_Millionth_Regression_1_9703.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17322",
+      "titre": "The Hero Cannot Rest",
+      "url": "https://www.scan-manga.com/17322/The-Hero-Cannot-Rest.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Hero_Cannot_Rest_1_6185.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -73136,6 +76098,43 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14142-82839",
+      "titre": "The Indomitable Martial King",
+      "url": "https://www.scan-manga.com/14142-82839/The-Indomitable-Martial-King.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Indomitable_Martial_King_1_7748.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Studio Redice et Kyung-Il Yang et Lim Kyung-bae",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15570",
+      "titre": "The Isekai Doctor - Any Sufficiently Advanced Medical Science Is Indistinguishable From Magic",
+      "url": "https://www.scan-manga.com/15570/The-Isekai-Doctor-Any-Sufficiently-Advanced-Medical-Science-Is-Indistinguishable-From-Magic.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Isekai_Doctor_-_Any_Sufficiently_Advanced_Medical_Science_Is_Indistinguishable_From_Magic_1_9116.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen",
+        "Isekai"
+      ],
+      "auteur": "Houkou Tsuda et Nobuhide Takishita",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-isolated-zone",
       "titre": "The Isolated Zone",
       "url": "https://sushiscan.net/catalogue/the-isolated-zone/",
@@ -73200,6 +76199,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-12868-20464",
+      "titre": "The Knight King Who Returned with a God",
+      "url": "https://www.scan-manga.com/12868-20464/The-Knight-King-Who-Returned-with-a-God.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Knight_King_Who_Returned_with_a_God_1_7140.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "mdx-e959ee87-cae7-4903-82b3-fa8800bb8ce6",
       "mangadexId": "e959ee87-cae7-4903-82b3-fa8800bb8ce6",
       "titre": "The Lady and the Beast",
@@ -73234,6 +76251,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-9173-41104",
+      "titre": "The Lazy Prince Becomes a Genius",
+      "url": "https://www.scan-manga.com/9173-41104/The-Lazy-Prince-Becomes-a-Genius.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Lazy_Prince_Becomes_a_Genius_1_2698.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -73333,6 +76368,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14961",
+      "titre": "The Main Heroines Are Trying to Kill Me",
+      "url": "https://www.scan-manga.com/14961/The-Main-Heroines-Are-Trying-to-Kill-Me.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Main_Heroines_Are_Trying_to_Kill_Me_1_4617.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Yeonjin Jeong et Mamo Kim et RAL",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-manhattan-projects",
       "titre": "The Manhattan Projects",
       "url": "https://sushiscan.net/catalogue/the-manhattan-projects/",
@@ -73346,6 +76399,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16981",
+      "titre": "The Mansion Awaits Spring",
+      "url": "https://www.scan-manga.com/16981/The-Mansion-Awaits-Spring.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Mansion_Awaits_Spring_1_5465.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "Webtoon 2026 - Bora Lee et Ant Studio",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -73491,6 +76562,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-11135-16643",
+      "titre": "The Novel",
+      "url": "https://www.scan-manga.com/11135-16643/The-Novel-s-Extra-Remake.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Novel-s_Extra_(Remake)_1_4445.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-outsider",
       "titre": "The Outsider",
       "url": "https://sushiscan.net/catalogue/the-outsider/",
@@ -73560,6 +76647,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-13120-47292",
+      "titre": "The Problematic Prince",
+      "url": "https://www.scan-manga.com/13120-47292/The-Problematic-Prince-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Problematic_Prince_(Novel)_1_845.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "RiMA et Solche",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -73643,6 +76748,40 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16454",
+      "titre": "The Rebel of the Tyrant Noble Family",
+      "url": "https://www.scan-manga.com/16454/The-Rebel-of-the-Tyrant-Noble-Family.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Rebel_of_the_Tyrant_Noble_Family_1_773.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14690-03459",
+      "titre": "The Regressed Mercenary",
+      "url": "https://www.scan-manga.com/14690-03459/The-Regressed-Mercenary-s-Machinations.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Regressed_Mercenary-s_Machinations_1_1962.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-regressed-son-of-a-duke-is-an-assassin",
       "titre": "The Regressed Son Of A Duke Is An Assassin",
       "url": "https://sushiscan.net/catalogue/the-regressed-son-of-a-duke-is-an-assassin/",
@@ -73656,6 +76795,42 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16523-19330",
+      "titre": "The Regressed Villainess Takes a Vow of Chastity",
+      "url": "https://www.scan-manga.com/16523-19330/The-Regressed-Villainess-Takes-a-Vow-of-Chastity.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Regressed_Villainess_Takes_a_Vow_of_Chastity_1_2314.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17327",
+      "titre": "The Regressor and the Blind Saintess",
+      "url": "https://www.scan-manga.com/17327/The-Regressor-and-the-Blind-Saintess.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Regressor_and_the_Blind_Saintess_1_4133.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "Webtoon 2026 - Wu Ki et Papapa et Vadada",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -73681,6 +76856,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-8775-13489",
+      "titre": "The Return of the Disaster-Class Hero",
+      "url": "https://www.scan-manga.com/8775-13489/The-Return-of-the-Disaster-Class-Hero.html",
+      "cover": "https://static.scan-manga.com/img/manga/Resurrection_of_the_Catastrophic_Hero_1_6583.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-the-riddler-annee-un",
@@ -73949,6 +77142,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17059",
+      "titre": "The Sword Saint Reincarnated Into a Noble Mage Family",
+      "url": "https://www.scan-manga.com/17059/The-Sword-Saint-Reincarnated-Into-a-Noble-Mage-Family.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Sword_Saint_Reincarnated_Into_a_Noble_Mage_Family_1_1311.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2026 - Otoufu et Beast Station",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-swordsman",
       "titre": "The Swordsman",
       "url": "https://sushiscan.net/catalogue/the-swordsman/",
@@ -74015,6 +77226,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17497",
+      "titre": "The Toy Doll Princess Weds in the Wilds",
+      "url": "https://www.scan-manga.com/17497/The-Toy-Doll-Princess-Weds-in-the-Wilds.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Toy_Doll_Princess_Weds_in_the_Wilds_1_7275.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -74232,6 +77461,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-16175-72601",
+      "titre": "The Wandering Knight",
+      "url": "https://www.scan-manga.com/16175-72601/The-Wandering-Knight-s-Survival-Manual.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Wandering_Knight-s_Survival_Manual_1_1503.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-the-weatherman",
       "titre": "The Weatherman",
       "url": "https://sushiscan.net/catalogue/the-weatherman/",
@@ -74421,6 +77666,42 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17433",
+      "titre": "The Youngest Daughter of the Snake Family",
+      "url": "https://www.scan-manga.com/17433/The-Youngest-Daughter-of-the-Snake-Family.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Youngest_Daughter_of_the_Snake_Family_1_3825.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-16284",
+      "titre": "The Youngest Has Many Secrets",
+      "url": "https://www.scan-manga.com/16284/The-Youngest-Has-Many-Secrets.html",
+      "cover": "https://static.scan-manga.com/img/manga/The_Youngest_Has_Many_Secrets_1_2965.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -74843,6 +78124,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17098",
+      "titre": "Time Healer Ceres",
+      "url": "https://www.scan-manga.com/17098/Time-Healer-Ceres.html",
+      "cover": "https://static.scan-manga.com/img/manga/Time_Healer_Ceres_1_7801.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Saidin",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -78248,6 +81547,42 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-9564",
+      "titre": "Unnie, I Like You!",
+      "url": "https://www.scan-manga.com/9564/Unnie-I-Like-You.html",
+      "cover": "https://static.scan-manga.com/img/manga/Unnie_I_like_you_1_3801.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2021 - Jeongussi",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-15407",
+      "titre": "Unrivaled Spear Ghost",
+      "url": "https://www.scan-manga.com/15407/Unrivaled-Spear-Ghost.html",
+      "cover": "https://static.scan-manga.com/img/manga/Unrivaled_Spear_Ghost_1_3896.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Seinen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-uq-holder",
       "titre": "Uq Holder",
       "url": "https://sushiscan.net/catalogue/uq-holder/",
@@ -79165,6 +82500,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-8547-47643",
+      "titre": "Villain to Kill",
+      "url": "https://www.scan-manga.com/8547-47643/Villain-to-Kill.html",
+      "cover": "https://static.scan-manga.com/img/manga/Villain_to_KILL_1_5393.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Webtoon 2021 - EunJi et Pupin",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-villain-to-kill",
       "titre": "Villain To Kill",
       "url": "https://sushiscan.net/catalogue/villain-to-kill/",
@@ -79464,6 +82817,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-15226",
+      "titre": "Wait For Me After School",
+      "url": "https://www.scan-manga.com/15226/Wait-For-Me-After-School-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Wait_For_Me_After_School_(Novel)_1_7028.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Jiang Zi Bei",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "ss-waiting-for-spring",
@@ -79786,6 +83157,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-11446",
+      "titre": "Warning! Beware of the Dog",
+      "url": "https://www.scan-manga.com/11446/Warning-Beware-of-the-Dog.html",
+      "cover": "https://static.scan-manga.com/img/manga/Warning_Beware_of_the_Dog_1_1653.jpg",
+      "type": "manhua",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-warren-ellis-presente-hellblazer",
       "titre": "Warren Ellis Presente Hellblazer",
       "url": "https://sushiscan.net/catalogue/warren-ellis-presente-hellblazer/",
@@ -79815,6 +83204,22 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17250",
+      "titre": "Wasn",
+      "url": "https://www.scan-manga.com/17250/Wasn-t-I-the-Female-Lead-of-a-Regret-Novel.html",
+      "cover": "https://static.scan-manga.com/img/manga/Wasn-t_I_the_Female_Lead_of_a_Regret_Novel_1_3245.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -79982,6 +83387,24 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-17202",
+      "titre": "We Hate the Male Lead",
+      "url": "https://www.scan-manga.com/17202/We-Hate-the-Male-Lead.html",
+      "cover": "https://static.scan-manga.com/img/manga/We_Hate_the_Male_Lead_1_2180.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Webtoon 2024 - Seo Lee et Sansobi",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-we-must-never-fall-in-love",
       "titre": "We Must Never Fall In Love",
       "url": "https://sushiscan.net/catalogue/we-must-never-fall-in-love/",
@@ -80126,6 +83549,22 @@
       "lecteurIntegre": false
     },
     {
+      "id": "sm-14710",
+      "titre": "What",
+      "url": "https://www.scan-manga.com/14710/What-s-Your-Name.html",
+      "cover": "https://static.scan-manga.com/img/manga/What-s_Your_Name_1_7048.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
+    },
+    {
       "id": "ss-what-if-marvel-deluxe-2018",
       "titre": "What If Marvel Deluxe 2018",
       "url": "https://sushiscan.net/catalogue/what-if-marvel-deluxe-2018/",
@@ -80155,6 +83594,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-17445-11132",
+      "titre": "When the Bitter Wind Blows",
+      "url": "https://www.scan-manga.com/17445-11132/When-the-Bitter-Wind-Blows.html",
+      "cover": "https://static.scan-manga.com/img/manga/When_the_Bitter_Wind_Blows_1_8860.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Josei"
+      ],
+      "auteur": "",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -80203,6 +83660,24 @@
       "dernierChapitre": 0,
       "sourceNom": "Sushiscan",
       "sourceUrl": "https://sushiscan.net",
+      "lecteurIntegre": false
+    },
+    {
+      "id": "sm-14552-73033",
+      "titre": "Why Do You Love Me When I Refuse Your Request?",
+      "url": "https://www.scan-manga.com/14552-73033/Why-Do-You-Love-Me-When-I-Refuse-Your-Request.html",
+      "cover": "https://static.scan-manga.com/img/manga/Why_Do_You_Love_Me_When_I_Refuse_Your_Request_1_3177.jpg",
+      "type": "manhwa",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shojo"
+      ],
+      "auteur": "Seo Children et Yeonji",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
       "lecteurIntegre": false
     },
     {
@@ -81801,7 +85276,7 @@
       "mangadexId": "6c62d637-4004-426f-ba7f-be45e18941b6",
       "titre": "Yankee JK Kuzuhana-chan",
       "url": "https://mangadex.org/title/6c62d637-4004-426f-ba7f-be45e18941b6",
-      "cover": "https://uploads.mangadex.org/covers/6c62d637-4004-426f-ba7f-be45e18941b6/bbec5f51-532b-4f05-92f0-6241fb446f74.jpg.512.jpg",
+      "cover": "https://uploads.mangadex.org/covers/6c62d637-4004-426f-ba7f-be45e18941b6/b7a0d7f9-d31f-496e-9bc6-135e3ae32f91.jpg.512.jpg",
       "type": "manga",
       "statut": "en cours",
       "synopsis": "Au début de l'année scolaire, Saotome Hodaka intègre le lycée préfectoral de Moteshiro, ancien établissement réservé aux filles et récemment devenu mixte. Il découvre rapidement que le ratio garçons/filles est de 1:359! Bien que cela puisse sembler être un paradis pour certains, la majorité des élèves sont des délinquantes, et Saotome se retrouve aussitôt extorqué par certaines des filles les plus agressives. Par chance, il est sauvé malgré lui par Hanako Kuzuryu, une belle délinquante qui aspire seulement à être laissée en paix. Est-ce le début d'une nouvelle amitié ? Comment la vie de Saotom",
@@ -81815,6 +85290,24 @@
       "sourceNom": "MangaDex",
       "sourceUrl": "https://mangadex.org",
       "lecteurIntegre": true
+    },
+    {
+      "id": "sm-7402",
+      "titre": "Yankee JK Kuzuhana-chan",
+      "url": "https://www.scan-manga.com/7402/Yankee-JK-Kuzuhana-chan.html",
+      "cover": "https://static.scan-manga.com/img/manga/Yankee_JK_Kuzuhana-chan_1_2900.jpg",
+      "type": "manga",
+      "statut": "en cours",
+      "synopsis": "",
+      "genres": [
+        "Shonen"
+      ],
+      "auteur": "Toshinori Sogabe",
+      "note": 0.0,
+      "dernierChapitre": 0,
+      "sourceNom": "Scan-Manga",
+      "sourceUrl": "https://www.scan-manga.com",
+      "lecteurIntegre": false
     },
     {
       "id": "mdx-478feb7a-efa3-4912-8faf-18d287f33cab",
